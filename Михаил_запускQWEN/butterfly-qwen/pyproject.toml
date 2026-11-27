@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "butterfly-qwen"
+version = "0.1.0"
+description = "Reproducible adult butterfly and moth detection with Qwen and model comparison"
+requires-python = ">=3.11,<3.14"
+dependencies = ["Pillow>=11.3,<12", "numpy>=2.2,<3"]
+
+[project.optional-dependencies]
+inference = ["torch==2.8.0", "torchvision==0.23.0", "transformers==4.57.1", "accelerate==1.11.0"]
+dev = ["pytest>=8,<10"]
+
+[project.scripts]
+butterfly = "butterfly_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["butterfly_pipeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
