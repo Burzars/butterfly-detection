@@ -1,0 +1,119 @@
+{
+  "public_name": "Проверьте рамки вокруг взрослых бабочек",
+  "public_description": "Проверьте всю фотографию: все ли взрослые бабочки выделены, нет ли лишних рамок и правильно ли проведены границы.",
+  "public_instructions": "<p><strong>Обучение review.</strong> На странице восемь примеров. Сначала выберите свой вердикт и нажмите «Проверить ответ». Подсказка появится всегда — при верном и неверном ответе. Первый вердикт после этого изменить нельзя. Ответьте на каждый пример и ознакомьтесь с подсказкой. Затем отправьте всю страницу. Для доступа к экзамену нужны минимум 7 правильных первых ответов из 8. Причины ошибок не оцениваются.</p><p><strong>Обучение и экзамен.</strong> На этих этапах кнопки «Пропустить» нет: выполните все примеры текущей страницы и нажмите «Отправить». Чтобы прекратить выполнение, используйте «Выйти». Упоминания кнопки «Пропустить» и ограничений за пропуски ниже относятся только к основным заданиям.</p><h1>Инструкция по проверке разметки взрослых бабочек</h1>\n<p>Вам показана фотография с рамками, нарисованными другим исполнителем. Проверьте, найдены ли все взрослые бабочки, нет ли лишних выделений и правильно ли проведены границы. Оценивайте весь ответ по фотографии, а не только отдельные рамки.</p>\n<p><strong>Разметка считается верной, только если все взрослые бабочки выделены правильно и лишних рамок нет. Даже одна пропущенная бабочка или одна ошибочная рамка означает, что разметка требует исправления.</strong></p>\n<p>Проверка должна быть независимой. Если вам попалась собственная разметка, воспользуйтесь кнопкой «Пропустить» и сообщите заказчику об этом случае.</p>\n<h2>Какие объекты должны быть выделены</h2>\n<p>В целевой класс входят все взрослые дневные и ночные бабочки, включая мотыльков и моль. Разделять их на группы и определять вид не нужно. Взрослая моль должна быть выделена, даже если она маленькая или неприметная.</p>\n<p><strong>Гусеницы, другие личинки, куколки, другие насекомые и тени не размечаются.</strong> Рамка вокруг такого объекта является ошибкой. Если рядом со взрослой бабочкой находится гусеница, рамка нужна только взрослой бабочке.</p>\n<img width=\"100%\" style=\"max-width:100%;height:auto;margin:16px auto\" alt=\"Взрослая бабочка, мотылёк и моль должны быть выделены. Гусеница, куколка и стрекоза не должны быть выделены.\" src=\"https://i.ibb.co/TBX52qrx/bbox-1.jpg\" />\n<h2>Как проверить ответ</h2>\n<ol><li>Убедитесь, что изображение загрузилось и виден весь кадр.</li><li>Самостоятельно осмотрите фотографию и найдите всех взрослых бабочек. Проверьте центр, края и углы, а также области вне уже нарисованных рамок.</li><li>Сопоставьте объекты и рамки: у каждой бабочки должна быть ровно одна отдельная рамка; у каждой рамки должен быть свой целевой объект.</li><li>Проверьте границы каждой рамки: внутри находятся все различимые видимые крылья, тело, усики и лапки; большого лишнего отступа нет.</li><li>Оцените ответ целиком. Если обнаружена хотя бы одна ошибка, разметка требует исправления. Если ошибок нет, разметка верна.</li></ol>\n<h2>Когда разметка требует исправления</h2>\n<table><thead><tr><th>Ошибка</th><th>Что искать на фотографии</th></tr></thead><tbody><tr><td>Пропущенный объект</td><td>Взрослая бабочка, мотылёк или моль видны, но отдельной рамки вокруг них нет.</td></tr><tr><td>Лишняя рамка</td><td>Выделены гусеница, личинка, куколка, другое насекомое, тень или фон.</td></tr><tr><td>Неверные границы</td><td>Рамка отрезает видимые части бабочки либо оставляет большой лишний запас вокруг неё.</td></tr><tr><td>Повторное выделение</td><td>Одна и та же бабочка выделена двумя или несколькими рамками.</td></tr><tr><td>Объединение объектов</td><td>Несколько бабочек выделены одной общей рамкой.</td></tr><tr><td>Достроенные скрытые части</td><td>Рамка расширена под невидимое продолжение крыла или тела, скрытое другим объектом либо краем кадра.</td></tr></tbody></table>\n<p>Выберите «Требует исправления». Причины и комментарий можно указать по желанию: они помогают разобрать ошибку, но на балл экзамена и контроля влияет только правильный вердикт. Например: «Справа внизу пропущена бабочка» или «Рамка отрезает усики».</p>\n<img width=\"100%\" style=\"max-width:100%;height:auto;margin:16px auto\" src=\"https://i.ibb.co/21tYg4Hc/review-2.jpg\" /><p class=\"caption\">Пример 1. Слева ответ верный. Справа разметка требует исправления: одна бабочка не выделена, хотя остальные рамки проведены правильно. Проверяйте весь кадр.</p>\n<h2>Как оценивать границы рамки</h2>\n<p>Правильная рамка плотно охватывает все видимые части одной бабочки: крылья, тело, усики и лапки. Не принимайте рамку, которая обводит только тело или крылья и отрезает выступающие усики и лапки.</p>\n<p>Некоторое количество фона внутри прямоугольника допустимо. Рамка не повторяет контур объекта. Ошибкой является большой лишний запас, а не сам факт наличия фона.</p>\n<img width=\"100%\" style=\"max-width:100%;height:auto;margin:16px auto\" src=\"https://i.ibb.co/7d2yhSH7/bbox-2.jpg\" /><p class=\"caption\">Пример 2. Слева рамка верная. В центре слишком много лишнего пространства. Справа обрезаны усики и лапки. Два последних варианта требуют исправления.</p>\n<h2>Несколько бабочек и частично видимые объекты</h2>\n<p>Каждой бабочке нужна отдельная рамка. Рамки разных бабочек могут пересекаться — само по себе это не ошибка. Важно, чтобы каждая рамка учитывала видимые части именно своего объекта.</p>\n<p>Если бабочка закрыта листом, цветком или другим объектом, рамка охватывает только видимые части. Скрытые части не достраиваются. Если видимые части одной бабочки находятся по обе стороны листа, одна рамка может включать этот лист и фон между ними.</p>\n<p>Если бабочка обрезана краем фотографии, рамка заканчивается на границе кадра. Бабочку со сложенными крыльями проверяйте в её фактической позе: рамка не должна учитывать воображаемые расправленные крылья.</p>\n<img width=\"100%\" style=\"max-width:100%;height:auto;margin:16px auto\" alt=\"Правильные пересекающиеся рамки для семи бабочек и правильная рамка для бабочки у края исходного кадра.\" src=\"https://i.ibb.co/gn6MkNL/bbox-3.jpg\" /><p class=\"caption\">Пример 3. Оба ответа верные: слева каждой из семи бабочек соответствует отдельная рамка; справа выделена только видимая часть бабочки у края кадра.</p>\n<h2>Если рамок нет</h2>\n<p><strong>Отсутствие рамок не всегда является ошибкой.</strong> Если весь кадр просмотрен и взрослых бабочек действительно нет, пустая разметка верна. Например, на фото только гусеница, куколка или стрекоза. Если взрослая бабочка есть, отсутствие рамки означает пропуск объекта.</p>\n<p>Если фотография не появилась или редактор рамок не работает, обновите страницу и проверьте соединение. Не оценивайте разметку, пока не видите фотографию. Если сбой сохраняется, выйдите из задания и сообщите заказчику.</p>\n<p>Если объект нельзя уверенно распознать по инструкции, воспользуйтесь кнопкой «Пропустить» и сообщите заказчику, какой объект вызывает сомнение. </p><p>При сбое загрузки обновите страницу и проверьте соединение; если это не помогает, выйдите из задания и сообщите заказчику. После 10 пропущенных подряд страниц доступ к рабочему пулу приостанавливается на 30 минут.</p><h2>Допустимая точность границ</h2><p>Небольшой технический зазор и незначительная неточность в несколько пикселей допустимы, если все различимые видимые части объекта охвачены и нет большого запаса фона. Точное совпадение координат с рамкой составителя не требуется. Существенной ошибкой считаются заметно отрезанные видимые части, пропущенный объект, лишняя рамка или очевидно чрезмерный запас вокруг объекта.</p>",
+  "private_comment": "dz5-butterflies-2026-839:review",
+  "task_spec": {
+    "input_spec": {
+      "image": {
+        "type": "url",
+        "hidden": false,
+        "required": true
+      },
+      "regions": {
+        "type": "json",
+        "hidden": false,
+        "required": true
+      },
+      "photo_id": {
+        "type": "string",
+        "hidden": true,
+        "required": true
+      },
+      "annotation_id": {
+        "type": "string",
+        "hidden": true,
+        "required": true
+      },
+      "training_hint": {
+        "type": "string",
+        "hidden": false,
+        "required": false
+      },
+      "reference_status": {
+        "type": "string",
+        "hidden": false,
+        "required": true,
+        "allowed_values": [
+          "accept",
+          "reject"
+        ]
+      },
+      "source_worker_id": {
+        "type": "string",
+        "hidden": true,
+        "required": false
+      },
+      "interface_variant": {
+        "type": "string",
+        "hidden": true,
+        "required": true,
+        "allowed_values": [
+          "qualification"
+        ]
+      },
+      "review_learning_ui": {
+        "type": "string",
+        "hidden": true,
+        "required": true,
+        "allowed_values": [
+          "first_verdict_v1"
+        ]
+      },
+      "source_assignment_id": {
+        "type": "string",
+        "hidden": true,
+        "required": false
+      }
+    },
+    "output_spec": {
+      "status": {
+        "type": "string",
+        "hidden": false,
+        "required": true,
+        "allowed_values": [
+          "accept",
+          "reject"
+        ]
+      },
+      "understood": {
+        "type": "boolean",
+        "hidden": false,
+        "required": true
+      },
+      "draft_status": {
+        "type": "string",
+        "hidden": false,
+        "required": false
+      },
+      "feedback_seen": {
+        "type": "boolean",
+        "hidden": false,
+        "required": true
+      }
+    },
+    "view_spec": {
+      "type": "classic",
+      "assets": {
+        "script_urls": [
+          "$TOLOKA_ASSETS/js/toloka-handlebars-templates.js"
+        ]
+      },
+      "markup": "<div class=\"review-lesson\">\n<h3>Учебный пример</h3><p>Оцените всю фотографию и предложенные рамки. Подсказка появится после ответа. В зачёт идёт только первый ответ.</p>\n<div class=\"board\"><img alt=\"Фотография с предложенной разметкой\"><svg aria-label=\"Предложенные рамки\"></svg></div>\n<fieldset><legend>Ваш первый вердикт</legend>\n<label><input type=\"radio\" name=\"review-lesson-status\" value=\"accept\"> Разметка верна</label>\n<label><input type=\"radio\" name=\"review-lesson-status\" value=\"reject\"> Требует исправления</label>\n</fieldset>\n<button type=\"button\" data-action=\"check\">Проверить ответ</button>\n<p class=\"lesson-error\" role=\"alert\"></p>\n<section class=\"feedback\" hidden aria-live=\"polite\"><h4 class=\"verdict\"></h4><p class=\"expected\"></p><p class=\"hint\"></p><p>Первый ответ зафиксирован. Просмотр подсказки не меняет балл.</p><p class=\"ready\" hidden>Ответ сохранён. Ответьте на все восемь примеров и нажмите «Отправить» внизу страницы.</p></section>\n</div>\n",
+      "script": "/* The platform grades output.status against known_solutions; status is the first committed choice. */\nexports.Task=extendReview(TolokaHandlebarsTask,function(o){TolokaHandlebarsTask.call(this,o);},{\n onRender:function(){\n  var self=this,root=this.getDOMElement(),v=this.getSolution().output_values||{};this._root=root;this._input=this.getTask().input_values;\n  this._first=v.feedback_seen&&['accept','reject'].indexOf(v.status)>=0?v.status:null;this._draft=v.draft_status||this._first||'';\n  var svg=root.querySelector('svg');svg.setAttribute('viewBox','0 0 1000 1000');svg.setAttribute('preserveAspectRatio','none');\n  (this._input.regions||[]).forEach(function(r){var el=document.createElementNS('http://www.w3.org/2000/svg','rect');['left','top','width','height'].forEach(function(k,i){el.setAttribute(['x','y','width','height'][i],r[k]*1000);});svg.appendChild(el);});\n  root.querySelector('img').src=this._input.image;\n  root.querySelectorAll('input[type=radio]').forEach(function(el){el.name='review-learning-'+self.getTask().id;el.addEventListener('change',function(){if(!self._first){self._draft=el.value;self._sync();self._paint();}});});\n  root.querySelector('[data-action=check]').addEventListener('click',function(){self._action('check');});\n  this._paint();\n },\n _sync:function(){this.setSolutionOutputValues({status:this._first||'',draft_status:this._draft,feedback_seen:!!this._first,understood:!!this._first});},\n _paint:function(){var r=this._root;if(!r)return;var locked=!!this._first;r.querySelectorAll('input[type=radio]').forEach(function(el){el.disabled=locked;el.checked=el.value===(this._first||this._draft);},this);r.querySelector('[data-action=check]').hidden=locked;r.querySelector('.feedback').hidden=!locked;\n  if(locked){var correct=this._first===this._input.reference_status;r.querySelector('.feedback').className='feedback '+(correct?'correct':'incorrect');r.querySelector('.verdict').textContent=correct?'Правильно':'Неправильно — разберите пример';r.querySelector('.expected').textContent='Правильный вердикт: '+(this._input.reference_status==='accept'?'«Разметка верна».':'«Требует исправления».');r.querySelector('.hint').textContent=this._input.training_hint||'';r.querySelector('.ready').hidden=false;}\n },\n _action:function(action){var error=this._root.querySelector('.lesson-error');error.textContent='';\n  if(this._first)return;var image=this._root.querySelector('img');\n  if(!image.complete||!image.naturalWidth){error.textContent='Дождитесь загрузки фотографии. При сбое обновите страницу.';return;}\n  if(['accept','reject'].indexOf(this._draft)<0){error.textContent='Выберите вердикт.';return;}\n  this._first=this._draft;this._sync();this._paint();\n },\n validate:function(){if(!this._first){var m='Выберите вердикт и нажмите «Проверить ответ».';if(this._root)this._root.querySelector('.lesson-error').textContent=m;return {task_id:this.getTask().id,errors:{understood:{code:'REQUIRED',message:m}}};}return null;},\n setSolution:function(s){TolokaHandlebarsTask.prototype.setSolution.call(this,s);if(this._root){var v=s.output_values||{};this._first=v.feedback_seen&&['accept','reject'].indexOf(v.status)>=0?v.status:null;this._draft=v.draft_status||this._first||'';this._paint();}}\n});\nfunction extendReview(P,C,M){C.prototype=Object.create(P.prototype);Object.keys(M).forEach(function(k){C.prototype[k]=M[k];});return C;}\n",
+      "styles": ".review-lesson{font:16px/1.5 Arial,sans-serif;max-width:720px;margin:16px auto;padding:16px;border:1px solid #ddd;border-radius:10px}.review-lesson [hidden]{display:none!important}.review-lesson .board{position:relative;max-width:640px}.review-lesson img{display:block;width:100%;height:auto}.review-lesson svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.review-lesson rect{fill:transparent;stroke:#ed5b38;stroke-width:3;vector-effect:non-scaling-stroke}.review-lesson label{display:block;margin:10px}.review-lesson fieldset{margin:14px 0;border:1px solid #ddd}.review-lesson button{font:inherit;padding:10px 14px;border:1px solid #aaa;border-radius:7px;background:#ffdb4d;cursor:pointer}.review-lesson .feedback{border:2px solid #777;padding:14px;border-radius:8px}.review-lesson .correct{border-color:#168044}.review-lesson .incorrect{border-color:#bd263a}.review-lesson .lesson-error{color:#b00020;font-weight:bold}\n",
+      "settings": {
+        "showSkip": false,
+        "showTimer": true,
+        "showTitle": true,
+        "showFinish": true,
+        "showSubmit": true,
+        "showMessage": true,
+        "showFullscreen": true,
+        "showInstructions": true
+      }
+    }
+  },
+  "assignments_issuing_type": "AUTOMATED",
+  "assignments_automerge_enabled": false
+}

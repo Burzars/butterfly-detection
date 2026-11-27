@@ -65,6 +65,7 @@ python scripts/check_submission.py submission/submission.jsonl data/exam/dataset
 ```
 
 Подробнее:
+- полный снимок этапа разметки и воспроизведение одной командой — [`Максим_разметка/`](Максим_разметка/);
 - настройки разметки, допуска и контроля — `labeling/bbox/settings.md`, `labeling/review/settings.md`;
 - пересчёт допуска исполнителей без сети и токена — `labeling/yandex_tasks/NOTES.md`;
 - разбор спорных ответов и сборка эталона — `labeling/golden_review/README.md`.

@@ -1,0 +1,77 @@
+{
+  "project_id": "11894",
+  "private_name": "Обучение review: 7/8 первых ответов, подсказка после ответа",
+  "private_comment": "review-first-verdict-learning-v1",
+  "public_description": "8 бесплатных примеров. Самостоятельный первый вердикт, затем подсказка. Допуск к экзамену при 7/8.",
+  "will_expire": "2026-12-01T00:00:00",
+  "reward_per_assignment": 0,
+  "type": "TRAINING",
+  "assignment_max_duration_seconds": 3600,
+  "auto_accept_solutions": true,
+  "defaults": {
+    "default_overlap_for_new_task_suites": 1
+  },
+  "filter": {
+    "and": [
+      {
+        "category": "profile",
+        "key": "languages",
+        "operator": "IN",
+        "value": "RU"
+      },
+      {
+        "category": "skill",
+        "key": "21627",
+        "operator": "EQ",
+        "value": null
+      },
+      {
+        "category": "skill",
+        "key": "21629",
+        "operator": "EQ",
+        "value": null
+      },
+      {
+        "category": "skill",
+        "key": "21790",
+        "operator": "EQ",
+        "value": null
+      }
+    ]
+  },
+  "quality_control": {
+    "configs": [
+      {
+        "collector_config": {
+          "type": "GOLDEN_SET",
+          "parameters": {
+            "history_size": 8
+          }
+        },
+        "rules": [
+          {
+            "conditions": [
+              {
+                "key": "golden_set_answers_count",
+                "operator": "EQ",
+                "value": 8
+              },
+              {
+                "key": "golden_set_correct_answers_rate",
+                "operator": "GTE",
+                "value": 87
+              }
+            ],
+            "action": {
+              "type": "SET_SKILL",
+              "parameters": {
+                "skill_id": "21790",
+                "skill_value": 100
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

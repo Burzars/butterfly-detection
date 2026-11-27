@@ -1,0 +1,11 @@
+{
+  "python": "3.11.8 (v3.11.8:db85d51d3e, Feb  6 2024, 18:02:37) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "grading_dependencies": "Python standard library; certifi optional for HTTPS CA bundle",
+  "optional_image_tools": {
+    "Pillow": "13.0.0"
+  },
+  "certifi": "2026.10.19",
+  "platform_support": "macOS/Linux (fcntl); Windows requires WSL",
+  "note": "Historical environment record from 2026-11-19; see VALIDATION_CURRENT.txt for the repository check."
+}

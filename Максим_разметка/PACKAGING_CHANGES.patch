@@ -1,0 +1,142 @@
+--- original/ДЗ5/Яндекс_Задания/bbox_exam_control.py
++++ portable/ДЗ5/Яндекс_Задания/bbox_exam_control.py
+@@ -10,7 +10,7 @@
+ import time
+ from datetime import datetime, timezone
+ 
+-from build_projects import API, ACCOUNT_ID, WORK, save_json
++from portable_runtime import API, ACCOUNT_ID, WORK, save_json, load_token, load_runtime_ids
+ 
+ POLICY = WORK / 'configs/bbox_exam_scoring.json'
+ REPORT = WORK / 'state/bbox_exam_results.json'
+@@ -77,7 +77,7 @@
+ 
+ def load_policy():
+     policy = json.loads(POLICY.read_text())
+-    objects = json.loads((WORK / 'state/objects.json').read_text())['objects']
++    objects = load_runtime_ids()
+     expected = {'pool_id': objects['bbox_exam'], 'project_id': objects['bbox_project'],
+                 'skill_id': objects['bbox_skill'], 'opposite_skill_id': objects['review_skill']}
+     if any(policy[k] != value for k, value in expected.items()):
+@@ -226,12 +226,13 @@
+     parser.add_argument('--watch', action='store_true', help='Check once per minute until stopped')
+     args = parser.parse_args()
+     # Exclude concurrent graders, including a manual invocation during --watch.
++    (WORK / 'state').mkdir(exist_ok=True)
+     with (WORK / 'state/bbox_exam_control.lock').open('w') as lock:
+         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+         lock.write(str(os.getpid())); lock.flush()
+         while True:
+             try:
+-                token = Path('/private/tmp/dz5-api-session/token').read_text().strip()
++                token = load_token()
+                 training_result=None;training_error=None
+                 if (WORK/'configs/bbox_training_scoring.json').exists():
+                     try:
+--- original/ДЗ5/Яндекс_Задания/bbox_training_control.py
++++ portable/ДЗ5/Яндекс_Задания/bbox_training_control.py
+@@ -2,7 +2,7 @@
+ import hashlib
+ import json
+ from collections import defaultdict
+-from build_projects import WORK, ACCOUNT_ID, save_json
++from portable_runtime import WORK, ACCOUNT_ID, save_json, load_runtime_ids
+ 
+ 
+ def score_learning(assignments, gold):
+@@ -32,7 +32,7 @@
+ 
+ def run_training_once(api,apply=False):
+     policy=json.loads((WORK/'configs/bbox_training_scoring.json').read_text())
+-    objects=json.loads((WORK/'state/objects.json').read_text())['objects']
++    objects=load_runtime_ids()
+     if policy['pool_id']!=objects['bbox_training'] or policy['skill_id']!=objects['bbox_training_gate']:
+         raise RuntimeError('Wrong training admission binding')
+     if str(api.get('requester')['id'])!=ACCOUNT_ID:raise RuntimeError('Wrong account')
+--- original/ДЗ5/Яндекс_Задания/test_bbox_exam_control.py
++++ portable/ДЗ5/Яндекс_Задания/test_bbox_exam_control.py
+@@ -32,7 +32,7 @@
+ 
+     def fixture(self, correct):
+         policy, gold = c.load_policy()
+-        suite = json.loads((c.WORK/'state/quality_suite_bbox_exam.json').read_text())
++        suite = json.loads((c.WORK/'fixtures/bbox_exam_suite.json').read_text())
+         solutions = [{'output_values': copy.deepcopy(gold[str(t['input_values']['photo_id'])]['gold'])}
+                      for t in suite['tasks']]
+         for s in solutions[correct:]:
+--- original/ДЗ5/Яндекс_Задания/test_bbox_learning.py
++++ portable/ДЗ5/Яндекс_Задания/test_bbox_learning.py
+@@ -1,6 +1,6 @@
+ import copy,json,unittest
+ from unittest.mock import patch
+-from build_projects import WORK
++from portable_runtime import WORK, load_runtime_ids
+ from bbox_training_control import score_learning
+ 
+ class LearningTests(unittest.TestCase):
+@@ -25,8 +25,8 @@
+ 
+     def test_only_training_gate_is_granted_and_not_twice(self):
+         from bbox_training_control import run_training_once
+-        from build_projects import ACCOUNT_ID
+-        objects=json.loads((WORK/'state/objects.json').read_text())['objects']
++        from portable_runtime import ACCOUNT_ID
++        objects=load_runtime_ids()
+         policy=json.loads((WORK/'configs/bbox_training_scoring.json').read_text())
+         for n in [6,7]:
+             _,answers=self.fixture(n)
+--- original/ДЗ5/Яндекс_Задания/build_projects.py
++++ portable/ДЗ5/Яндекс_Задания/historical_scripts/build_projects.py
+@@ -11,12 +11,10 @@
+ from html import escape
+ from pathlib import Path
+ 
+-ROOT = Path(__file__).resolve().parents[2]
+-WORK = Path(__file__).resolve().parent
+-sys.path.insert(0, str(ROOT / 'ДЗ2_готовое_решение'))
+-from hw2_api import API, APIError, save_json, instruction_html
+-
+-os.environ['SSL_CERT_FILE'] = str(ROOT / '.transcription-tools/certifi/cacert.pem')
++WORK = Path(__file__).resolve().parent.parent
++ROOT = WORK.parents[1]
++sys.path.insert(0, str(WORK))
++from portable_runtime import API, APIError, save_json, instruction_html, load_token
+ ACCOUNT_ID = '6cf08dabc1685121c8ce951da950a23b'
+ PREFIX = 'dz5-butterflies-2026-839'
+ REASONS = {
+@@ -251,7 +249,6 @@
+         return '<p>' + str(count) + '. '
+     body = re.sub(r'<p\s+class="step">', number_step, body)
+     body = body.replace('<p class="bullet">', '<p>• ')
+-    sys.path.insert(0, str(ROOT / '.transcription-tools'))
+     from PIL import Image
+ 
+     def compact_image(match):
+@@ -350,9 +347,7 @@
+ 
+ class Drafts:
+     def __init__(self):
+-        token = os.environ.get('TOKEN')
+-        if not token:
+-            token = Path('/private/tmp/dz5-api-session/token').read_text(encoding='utf-8').strip()
++        token = load_token()
+         self.api = API(token)
+         self.state_path = WORK / 'state/objects.json'
+         self.state = json.loads(self.state_path.read_text()) if self.state_path.exists() else {'account_id': ACCOUNT_ID, 'objects': {}, 'pending': {}}
+--- original/ДЗ5/Проверка_эталонов/render_review.py
++++ portable/ДЗ5/Проверка_эталонов/render_review.py
+@@ -1,6 +1,5 @@
+ import sys,json,math
+ from pathlib import Path
+-sys.path.insert(0,str(Path(__file__).resolve().parents[2]/'.transcription-tools'))
+ from PIL import Image,ImageDraw,ImageFont
+ ROOT=Path(__file__).resolve().parents[1]/'Локальная_разметка';OUT=Path(__file__).resolve().parent
+ items=json.loads((ROOT/'dataset.json').read_text())['items'];a=json.loads((ROOT/'saved/annotations.json').read_text())['annotations']
+--- original/ДЗ5/Яндекс_Задания/КОНТРОЛЬ_ЭКЗАМЕНА_BBOX.md
++++ portable/ДЗ5/Яндекс_Задания/КОНТРОЛЬ_ЭКЗАМЕНА_BBOX.md
+@@ -1,3 +1,5 @@
++> Архивный журнал настройки: ниже сохранены прежние формулировки и промежуточные ID. На 19.11.2026 bbox завершён, процесс остановлен. Для переносимого запуска использовать README.md в корне архива; пути, зависимости и чтение токена адаптированы.
++
+ > Обновление 18.11.2026: из всех трёх этапов bbox удалены ответ «Изображение не загрузилось» и поле технического комментария. Доступны только «бабочки есть / нет». Актуальные пулы: обучение **6870109**, экзамен **6870108**, основной **6870107**. Подробности — BBOX_ДВА_ОТВЕТА.md.
+ 
+ > Процесс расширен на обучение bbox: отдельный обработчик, отдельный учебный навык 21744, порог 7/8 при IoU ≥ 0,75. Экзамен остаётся отдельным этапом с навыком 21627. Актуальная схема — ОБУЧЕНИЕ_BBOX_ПЕРВАЯ_ПОПЫТКА.md.
