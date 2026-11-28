@@ -7,7 +7,14 @@ venv/
 local/
 viz/
 data/images/
+data/images_66/
 data/exam/images/
+
+# данные, которые models/qwen/scripts/link_repo_data.sh подключает для кода Qwen
+models/golden.jsonl
+models/dataset.jsonl
+models/submission-template.jsonl
+models/dataset_handoff_400/
 
 *.pt
 *.safetensors

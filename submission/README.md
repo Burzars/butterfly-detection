@@ -1,6 +1,6 @@
 # Посылка в Контест
 
-`submission.jsonl` — предсказания итоговой конфигурации на `data/exam/dataset.jsonl`.
+`submission.jsonl` — предсказания итоговой конфигурации на `data/exam/dataset.jsonl`: Qwen3-VL-2B-Instruct с промптом `explicit_negatives_v1` (настройки — `models/README.md`). Получена автоматически, без ручной правки рамок, командой `bash models/qwen/run_contest_exam.sh`. 400 строк, 213 рамок, на 194 фото рамок нет. Результат в Контесте — 10 баллов из 10.
 
 Формат — как у предсказаний (`predictions/README.md`), но для Контеста:
 

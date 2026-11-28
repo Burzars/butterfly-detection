@@ -1,13 +1,15 @@
-# Credentials must never be committed
+__pycache__/
+*.py[cod]
+.venv/
 .env
 .env.*
 !.env.example
-*.pem
+.token
 *.key
-.venv/
-__pycache__/
-*.py[cod]
+*.pem
 *.lock
-# New runtime output (two requested historical reports are shipped explicitly)
+ДЗ5/Локальная_разметка/additional_66/
+ДЗ5/Локальная_разметка/saved/
+ДЗ5/Локальная_разметка/exports/
 ДЗ5/Яндекс_Задания/state/*health*.json
 ДЗ5/Яндекс_Задания/state/objects.json

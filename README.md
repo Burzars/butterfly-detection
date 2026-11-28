@@ -16,6 +16,7 @@
 ```
 data/
   sources_and_labels.jsonl       наш датасет: 400 фото с источниками и лицензиями
+  examples_66.jsonl              66 фото для обучений, экзаменов и контроля
   exam/dataset.jsonl             экзаменационный набор из Контеста (разметки нет)
   exam/submission-template.jsonl шаблон ответа из Контеста
 labeling/
@@ -54,20 +55,26 @@ python labeling/golden_review/build_golden.py \
   --decisions labeling/golden_review/decisions/misha.json labeling/golden_review/decisions/nastya.json \
   --override labeling/golden_review/decisions/arsenii.json
 
-# 3. Модели → predictions/  (команды — после переноса кода моделей, см. models/README.md)
+# 3. Модели → predictions/  (настройки и подробности — models/README.md).
+#    Grounding DINO и OWLv2: открыть models/grounding_dino.ipynb и models/owlv2.ipynb в Google Colab с GPU → «Выполнить все».
+#    Qwen3-VL-2B: нужен Mac с Apple Silicon.
+bash models/qwen/scripts/setup_mac.sh
+bash models/qwen/run_qwen.sh                     # базовый промпт и NMS 0,95
+bash models/qwen/run_qwen_prompt_experiment.sh   # промпт explicit_negatives_v1
 
 # 4. Метрики и лидерборд; рамки поверх фото для разбора ошибок.
 python eval/evaluate.py golden/golden.jsonl predictions/*.jsonl --by source_group --leaderboard eval/leaderboard.md
 python scripts/draw_boxes.py data/sources_and_labels.jsonl --golden golden/golden.jsonl --pred predictions/<файл>.jsonl --sample 20
 
-# 5. Посылка в Контест (команда сборки — после переноса кода моделей) и проверка формата.
+# 5. Посылка в Контест: итоговая конфигурация на экзамене (Mac) и проверка формата.
+bash models/qwen/run_contest_exam.sh             # → models/qwen/outputs/contest_exam/submission.jsonl
 python scripts/check_submission.py submission/submission.jsonl data/exam/dataset.jsonl
 ```
 
 Подробнее:
-- полный снимок этапа разметки и воспроизведение одной командой — [`Максим_разметка/`](Максим_разметка/);
+- полный снимок этапа разметки и воспроизведение одной командой — [`labeling/yandex_tasks/`](labeling/yandex_tasks/) (`python3 labeling/yandex_tasks/reproduce.py`);
 - настройки разметки, допуска и контроля — `labeling/bbox/settings.md`, `labeling/review/settings.md`;
-- пересчёт допуска исполнителей без сети и токена — `labeling/yandex_tasks/NOTES.md`;
+- пересчёт допуска исполнителей без сети и токена — `labeling/yandex_tasks/README.md`;
 - разбор спорных ответов и сборка эталона — `labeling/golden_review/README.md`.
 
 ## Результаты
@@ -84,7 +91,7 @@ python scripts/check_submission.py submission/submission.jsonl data/exam/dataset
 | OWLv2 base | | | | | | | | |
 | Qwen3-VL-2B-Instruct | | | | | | | | |
 
-**Итоговая конфигурация** (заполняется после переноса кода моделей): модель и версия весов, текстовый запрос, порог, преобразования изображения, обработка рамок.
+**Итоговая конфигурация:** Qwen3-VL-2B-Instruct, промпт `explicit_negatives_v1`, подробно — `models/README.md`.
 
 ## Ссылки
 
