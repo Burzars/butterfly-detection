@@ -1,14 +1,9 @@
-# общее
-pillow
-requests
-numpy
-scipy
-tqdm
+# Скрипты репозитория: scripts/, eval/, labeling/. Python 3.9+.
+# Метрики, сборка golden set, скачивание фото и проверки работают на стандартной библиотеке;
+# Pillow и requests нужны только для картинок с рамками (scripts/draw_boxes.py, labeling/golden_review/render_golden.py).
+pillow==13.0.0
+requests==2.34.2
 
-# модели
-torch
-transformers   # Qwen3-VL требует свежую версию
-accelerate
-bitsandbytes   # для Qwen в 4 битах, нужна видеокарта NVIDIA
-
-
+# Модели запускаются в своих окружениях:
+# - Qwen3-VL-2B — models/qwen/requirements-mac.txt (Mac с Apple Silicon, установка: models/qwen/scripts/setup_mac.sh);
+# - Grounding DINO и OWLv2 — Google Colab с GPU, версии пакетов — models/*_outputs/requirements_actual.txt.

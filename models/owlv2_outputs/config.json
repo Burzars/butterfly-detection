@@ -1,0 +1,68 @@
+{
+  "model": "google/owlv2-base-patch16-ensemble",
+  "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d",
+  "queries": [
+    "a photo of a butterfly",
+    "a photo of a moth"
+  ],
+  "score_thresholds": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.52,
+    0.54,
+    0.56,
+    0.58,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "baseline_threshold": 0.1,
+  "nms": 0.3,
+  "text_threshold": null,
+  "expectation_before_run": "Повышение порога уменьшит ложные срабатывания, но может снизить recall. Проверяем изменение F1@IoU 0,5.",
+  "recorded_at": "2026-11-27T20:01:18.142406+00:00",
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "dtype": "float32",
+  "seed": 42,
+  "disable_custom_kernels": false,
+  "image_processor": {
+    "do_normalize": true,
+    "do_pad": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "image_processor_type": "Owlv2ImageProcessor",
+    "image_std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ],
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "height": 960,
+      "width": 960
+    },
+    "do_convert_rgb": true
+  },
+  "orientation": "EXIF transpose; RGB",
+  "golden_sha256": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "timing": "preprocess+transfer+forward+postprocess; excludes download, weights, disk read, warmup; NMS measured separately"
+}

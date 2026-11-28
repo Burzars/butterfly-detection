@@ -7,7 +7,9 @@ __pycache__/
 data/images/*
 data/annotations/*
 data/external/*
-outputs/*
+# результаты запусков хранятся в git (outputs/), кроме галерей с фотографиями
+outputs/**/gallery/
+outputs/**/comparison_gallery/
 !**/.gitkeep
 
 .cache/

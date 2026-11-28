@@ -4,9 +4,9 @@
 
 | Модель | Код | Кто запускал и где | Как повторить |
 |---|---|---|---|
-| Grounding DINO tiny | [`grounding_dino.ipynb`](grounding_dino.ipynb) | Анастасия, Google Colab, GPU T4 | открыть в Colab с GPU → «Выполнить все» |
-| OWLv2 base | [`owlv2.ipynb`](owlv2.ipynb) | Анастасия, Google Colab, GPU T4 | открыть в Colab с GPU → «Выполнить все» |
-| Qwen3-VL-2B-Instruct | [`qwen/`](qwen/) | Михаил, MacBook M3 Pro (Apple MPS) | `bash models/qwen/run_qwen.sh` из корня репозитория |
+| Grounding DINO tiny | [`grounding_dino.ipynb`](grounding_dino.ipynb), результаты — [`grounding_dino_outputs/`](grounding_dino_outputs/) | Анастасия, Google Colab, GPU T4 | открыть в Colab с GPU → «Выполнить все» |
+| OWLv2 base | [`owlv2.ipynb`](owlv2.ipynb), результаты — [`owlv2_outputs/`](owlv2_outputs/) | Анастасия, Google Colab, GPU T4 | открыть в Colab с GPU → «Выполнить все» |
+| Qwen3-VL-2B-Instruct | [`qwen/`](qwen/), результаты — [`qwen/outputs/`](qwen/outputs/) | Михаил, MacBook M3 Pro (Apple MPS) | `bash models/qwen/run_qwen.sh` из корня репозитория |
 
 Правила для всех моделей:
 
@@ -24,6 +24,19 @@
 3. без повторного запуска модели перебирает порог уверенности, после порога удаляет дубли (NMS) и считает метрики: F1@IoU 0,5 и 0,75 с максимальным паросочетанием рамок, как в Контесте, на всём наборе и по группам;
 4. показывает примеры ошибок (зелёные рамки — эталон, оранжевые — модель) и упаковывает результаты в ZIP: настройки, предсказания при лучшем и исходном пороге, таблицу перебора порогов, метрики, версии пакетов.
 
+Результаты запусков 27.11.2026 распакованы из этих ZIP в [`grounding_dino_outputs/`](grounding_dino_outputs/) и [`owlv2_outputs/`](owlv2_outputs/):
+
+- `config.json`, `best_config.json` — настройки и выбранный порог;
+- `raw_predictions.jsonl` — все рамки модели с порогом 0,10, до NMS, с оценками и временем;
+- `predictions.jsonl` и `baseline_predictions.jsonl` — рамки при лучшем и исходном пороге;
+- `threshold_search.csv` — перебор порогов; `metrics.csv`, `metrics_by_group.csv`, `per_image_*.csv` — метрики;
+- `attempt_history.jsonl`, `errors.json`, `download_errors.json` — журнал попыток и ошибок;
+- `image_manifest.json`, `photo_groups.json` — какие фото обработаны (SHA-256 совпадают с датасетом) и их группы;
+- `requirements_actual.txt` — версии всех пакетов; `experiment_result.txt` — ожидание и итог эксперимента;
+- `error_*.png` — примеры ошибок.
+
+Копия golden из ZIP не включена — она побайтно равна `golden/golden.jsonl`.
+
 | | Grounding DINO tiny | OWLv2 base |
 |---|---|---|
 | Веса | `IDEA-Research/grounding-dino-tiny`, ревизия `a2bb814dd30d776dcf7e30523b00659f4f141c71` | `google/owlv2-base-patch16-ensemble`, ревизия `cfd3195ba4ea9592eec887ded089f4c08eff231d` |
@@ -34,7 +47,7 @@
 | Изображение | EXIF-поворот, RGB, стандартная предобработка процессора модели | то же |
 | Обработка рамок | пиксели → доли кадра, обрезка по границе кадра, рамки нулевой площади отбрасываются | то же |
 | Вычисления | float32, seed 42 | float32, seed 42 |
-| Среда | Colab, GPU T4, PyTorch 2.14.1+cu130, Transformers 5.22.1 | то же |
+| Среда | Colab, GPU Tesla T4, Python 3.13.16, PyTorch 2.14.1+cu130, Transformers 5.22.1, Accelerate 1.15.0, timm 1.0.31, Pillow 11.3.0, NumPy 2.4.6 (все пакеты — `requirements_actual.txt`) | то же |
 | Время модели на 400 фото | 174,3 с (≈ 0,44 с/фото) | 366,9 с (≈ 0,92 с/фото) |
 
 Время — предобработка, перенос на GPU, прогон модели и постобработка; без скачивания фото, загрузки весов, чтения с диска и прогрева.
@@ -43,11 +56,11 @@
 
 ## Qwen3-VL-2B-Instruct
 
-Код, тесты и подробная документация — [`qwen/`](qwen/) ([README](qwen/README.md)). Код перенесён из рабочей папки Михаила без изменений; данные репозитория подключает `qwen/scripts/link_repo_data.sh`.
+Код, тесты и подробная документация — [`qwen/`](qwen/) ([README](qwen/README.md)). Код перенесён из рабочей папки Михаила без изменений; данные репозитория подключает `qwen/scripts/link_repo_data.sh`. Результаты всех запусков — [`qwen/outputs/`](qwen/outputs/) (без галерей с фото): ответы модели и журналы (`qwen_raw/`, `qwen_nms095/`, `qwen_explicit_negatives/`, `contest_exam/`), планы экспериментов, записанные до запуска, отчёты (`REPORT.md`, `ERROR_ANALYSIS.md`, `prompt_experiment/`), окружение и выбранная конфигурация `qwen_selection.json`. SHA-256 кода в `qwen_selection.json` совпадает с файлами в репозитории.
 
 | Настройка | Значение |
 |---|---|
-| Веса | `Qwen/Qwen3-VL-2B-Instruct`, исходные FP16, без квантования. Точная ревизия записана при запуске в `qwen/outputs/model_revision.json` |
+| Веса | `Qwen/Qwen3-VL-2B-Instruct`, ревизия `89644892e4d85e24eaac8bacfd4f463576704203` (`qwen/outputs/model_revision.json`), исходные FP16, без квантования |
 | Устройство | Apple MPS (MacBook M3 Pro, 18 ГиБ), переход на CPU запрещён (`PYTORCH_ENABLE_MPS_FALLBACK=0`) |
 | Генерация | жадная (`do_sample=False`, `num_beams=1`), до 1024 новых токенов, seed 42, внимание SDPA |
 | Изображение | EXIF-поворот; процессор Qwen с ограничением 65 536–786 432 пикселей |
@@ -69,6 +82,15 @@ bash models/qwen/run_contest_exam.sh                 # итоговая конф
 
 57 тестов кода идут без весов, фото и Mac — нужны только Pillow, NumPy и pytest: `cd models/qwen && python -m pytest -q`.
 
+**Повтор на другом компьютере.** В `qwen/outputs/` лежат записи исходных запусков на Mac Михаила, в них зашиты пути его компьютера, и замороженные настройки с ними не совпадут. Чтобы заново прогнать экзамен Контеста, сначала переименуйте старую папку, затем запустите скрипт — он возьмёт ту же выбранную конфигурацию `qwen/outputs/qwen_selection.json` и проверит, что код и версия весов не изменились:
+
+```bash
+mv models/qwen/outputs/contest_exam models/qwen/outputs/contest_exam_original
+bash models/qwen/run_contest_exam.sh
+```
+
+Чтобы повторить все запуски на 400 фото с нуля, так же переименуйте всю папку `models/qwen/outputs/`.
+
 Прерванный запуск продолжается той же командой: уже обработанные фото не повторяются, фото с ошибкой повторяются до трёх раз с теми же настройками.
 
 ## Эксперименты с одним фактором
@@ -79,10 +101,10 @@ bash models/qwen/run_contest_exam.sh                 # итоговая конф
 |---|---|---|---|---|
 | Grounding DINO | порог 0,25 → 0,45 | «Повышение порога уменьшит ложные срабатывания, но может снизить recall» (ячейка «Настройки» ноутбука) | 0,650 → 0,729 | 251 → 116 / 8 → 39 |
 | OWLv2 | порог 0,10 → 0,58 | то же | 0,496 → 0,823 | 434 → 24 / 23 → 58 |
-| Qwen | NMS выкл. → IoU 0,95 | удаление почти одинаковых рамок уменьшит ложные; риск — удалить две сильно перекрывающиеся бабочки (`qwen/README.md`) | 0,951 → 0,951 | NMS не удалил ни одной рамки |
-| Qwen | промпт `detailed` → `explicit_negatives_v1` | явное исключение мух, жуков, пчёл, ос и муравьёв уменьшит ложные; риск — больше пропусков мотыльков со сложенными крыльями ([план](qwen/docs/superpowers/plans/2026-11-19-prompt-experiment.md)) | 0,951 → 0,960 | 19 → 13 / 6 → 7 |
+| Qwen | NMS выкл. → IoU 0,95 | удаление почти одинаковых рамок уменьшит ложные; риск — удалить две сильно перекрывающиеся бабочки (`qwen/outputs/experiment_plan.json`) | 0,951 → 0,951 | NMS не удалил ни одной рамки |
+| Qwen | промпт `detailed` → `explicit_negatives_v1` | явное исключение мух, жуков, пчёл, ос и муравьёв уменьшит ложные; риск — больше пропусков мотыльков со сложенными крыльями (`qwen/outputs/prompt_experiment/plan.json`, [план](qwen/docs/superpowers/plans/2026-11-19-prompt-experiment.md)) | 0,951 → 0,960 | 19 → 13 / 6 → 7 |
 
-Цифры Grounding DINO и OWLv2 — из выводов ноутбуков, Qwen — из отчёта Михаила (`qwen/README.md`).
+Все цифры пересчитаны нашим `eval/evaluate.py` по файлам `predictions/` (`eval/leaderboard.md`) и совпадают с выводами ноутбуков и отчётами Михаила. Разбор ошибок на конкретных фото — `eval/error_analysis.md`.
 
 Оговорки:
 

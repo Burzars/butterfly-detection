@@ -1,0 +1,69 @@
+{
+  "model": "IDEA-Research/grounding-dino-tiny",
+  "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71",
+  "queries": "butterfly. moth.",
+  "score_thresholds": [
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.52,
+    0.54,
+    0.56,
+    0.58,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95
+  ],
+  "baseline_threshold": 0.25,
+  "nms": 0.3,
+  "text_threshold": 0.25,
+  "expectation_before_run": "Повышение порога уменьшит ложные срабатывания, но может снизить recall. Проверяем изменение F1@IoU 0,5.",
+  "recorded_at": "2026-11-27T19:44:55.721934+00:00",
+  "device": "cuda",
+  "device_name": "Tesla T4",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "dtype": "float32",
+  "seed": 42,
+  "disable_custom_kernels": true,
+  "image_processor": {
+    "do_convert_annotations": true,
+    "do_normalize": true,
+    "do_pad": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "format": "coco_detection",
+    "image_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "image_processor_type": "GroundingDinoImageProcessor",
+    "image_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "resample": 2,
+    "rescale_factor": 0.00392156862745098,
+    "size": {
+      "longest_edge": 1333,
+      "shortest_edge": 800
+    }
+  },
+  "orientation": "EXIF transpose; RGB",
+  "golden_sha256": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "timing": "preprocess+transfer+forward+postprocess; excludes download, weights, disk read, warmup; NMS measured separately",
+  "score_threshold": 0.45,
+  "inference_seconds": 174.29155571700028,
+  "selection": "max F1@IoU0.5; ties: fewer FP_on_empty, fewer FP, higher threshold"
+}

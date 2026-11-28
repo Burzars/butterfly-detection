@@ -1,0 +1,400 @@
+{"photo_id": 760640706, "boxes": [{"left": 0.258, "top": 0.215, "width": 0.28200000000000003, "height": 0.19000000000000003, "score": 1.0}], "error": null, "time_sec": 7.693927957909182}
+{"photo_id": 760734357, "boxes": [{"left": 0.049999999999999996, "top": 0.189, "width": 0.7670000000000001, "height": 0.623, "score": 1.0}], "error": null, "time_sec": 6.69016333296895}
+{"photo_id": 760748225, "boxes": [{"left": 0.291, "top": 0.27499999999999997, "width": 0.43000000000000005, "height": 0.4939999999999999, "score": 1.0}], "error": null, "time_sec": 3.400449834065512}
+{"photo_id": 760791732, "boxes": [{"left": 0.465, "top": 0.328, "width": 0.27599999999999997, "height": 0.374, "score": 1.0}, {"left": 0.131, "top": 0.318, "width": 0.21699999999999997, "height": 0.291, "score": 1.0}], "error": null, "time_sec": 8.57137025007978}
+{"photo_id": 760792279, "boxes": [{"left": 0.207, "top": 0.151, "width": 0.577, "height": 0.6940000000000001, "score": 1.0}], "error": null, "time_sec": 6.6431066249497235}
+{"photo_id": 760796949, "boxes": [{"left": 0.438, "top": 0.53, "width": 0.11900000000000005, "height": 0.19499999999999992, "score": 1.0}], "error": null, "time_sec": 7.01997841685079}
+{"photo_id": 760940688, "boxes": [{"left": 0.24, "top": 0.383, "width": 0.285, "height": 0.19899999999999995, "score": 1.0}], "error": null, "time_sec": 6.634946291102096}
+{"photo_id": 760980351, "boxes": [{"left": 0.2, "top": 0.295, "width": 0.08799999999999997, "height": 0.16, "score": 1.0}], "error": null, "time_sec": 7.693207334028557}
+{"photo_id": 761009261, "boxes": [{"left": 0.045, "top": 0.0, "width": 0.82, "height": 0.738, "score": 1.0}], "error": null, "time_sec": 7.105458916863427}
+{"photo_id": 761031630, "boxes": [{"left": 0.345, "top": 0.481, "width": 0.3320000000000001, "height": 0.17900000000000005, "score": 1.0}], "error": null, "time_sec": 6.532579082995653}
+{"photo_id": 761036691, "boxes": [{"left": 0.388, "top": 0.427, "width": 0.17699999999999994, "height": 0.166, "score": 1.0}], "error": null, "time_sec": 6.972510917112231}
+{"photo_id": 761036757, "boxes": [{"left": 0.408, "top": 0.445, "width": 0.13400000000000006, "height": 0.12000000000000004, "score": 1.0}], "error": null, "time_sec": 6.927004666998982}
+{"photo_id": 761037191, "boxes": [{"left": 0.429, "top": 0.422, "width": 0.13999999999999996, "height": 0.18699999999999997, "score": 1.0}], "error": null, "time_sec": 7.439891166053712}
+{"photo_id": 761039739, "boxes": [{"left": 0.118, "top": 0.178, "width": 0.6940000000000001, "height": 0.5949999999999999, "score": 1.0}], "error": null, "time_sec": 6.972887292038649}
+{"photo_id": 761058355, "boxes": [{"left": 0.229, "top": 0.219, "width": 0.5650000000000001, "height": 0.4890000000000001, "score": 1.0}], "error": null, "time_sec": 6.4294573329389095}
+{"photo_id": 761148032, "boxes": [{"left": 0.162, "top": 0.18000000000000002, "width": 0.5589999999999999, "height": 0.693, "score": 1.0}], "error": null, "time_sec": 6.489441958023235}
+{"photo_id": 761200954, "boxes": [{"left": 0.38, "top": 0.228, "width": 0.256, "height": 0.403, "score": 1.0}], "error": null, "time_sec": 6.886954125016928}
+{"photo_id": 761200985, "boxes": [{"left": 0.378, "top": 0.357, "width": 0.33399999999999996, "height": 0.29800000000000004, "score": 1.0}], "error": null, "time_sec": 6.390471125021577}
+{"photo_id": 761211825, "boxes": [{"left": 0.155, "top": 0.23, "width": 0.7200000000000001, "height": 0.507, "score": 1.0}], "error": null, "time_sec": 6.362837207969278}
+{"photo_id": 761244971, "boxes": [{"left": 0.322, "top": 0.397, "width": 0.4159999999999999, "height": 0.37000000000000005, "score": 1.0}], "error": null, "time_sec": 6.064551041927189}
+{"photo_id": 761284671, "boxes": [{"left": 0.13, "top": 0.102, "width": 0.488, "height": 0.699, "score": 1.0}], "error": null, "time_sec": 6.295145416865125}
+{"photo_id": 761308748, "boxes": [{"left": 0.39799999999999996, "top": 0.275, "width": 0.18000000000000002, "height": 0.13999999999999996, "score": 1.0}], "error": null, "time_sec": 8.062025000108406}
+{"photo_id": 761312810, "boxes": [{"left": 0.39799999999999996, "top": 0.33, "width": 0.227, "height": 0.295, "score": 1.0}], "error": null, "time_sec": 6.739160917000845}
+{"photo_id": 761321810, "boxes": [{"left": 0.33, "top": 0.383, "width": 0.24699999999999994, "height": 0.29200000000000004, "score": 1.0}], "error": null, "time_sec": 6.34970449982211}
+{"photo_id": 761333301, "boxes": [{"left": 0.027, "top": 0.245, "width": 0.729, "height": 0.368, "score": 1.0}], "error": null, "time_sec": 7.6978178329300135}
+{"photo_id": 761334338, "boxes": [], "error": null, "time_sec": 2.0888500830624253}
+{"photo_id": 761335297, "boxes": [{"left": 0.376, "top": 0.338, "width": 0.236, "height": 0.307, "score": 1.0}], "error": null, "time_sec": 7.32112545799464}
+{"photo_id": 761335307, "boxes": [{"left": 0.383, "top": 0.241, "width": 0.18899999999999995, "height": 0.31700000000000006, "score": 1.0}], "error": null, "time_sec": 8.64492620807141}
+{"photo_id": 761336278, "boxes": [{"left": 0.222, "top": 0.23299999999999998, "width": 0.44000000000000006, "height": 0.487, "score": 1.0}], "error": null, "time_sec": 9.567024125019088}
+{"photo_id": 761337769, "boxes": [{"left": 0.155, "top": 0.139, "width": 0.373, "height": 0.5159999999999999, "score": 1.0}], "error": null, "time_sec": 8.397125500021502}
+{"photo_id": 761337785, "boxes": [{"left": 0.415, "top": 0.312, "width": 0.25500000000000006, "height": 0.34, "score": 1.0}], "error": null, "time_sec": 8.462070666952059}
+{"photo_id": 761346782, "boxes": [{"left": 0.318, "top": 0.297, "width": 0.41, "height": 0.38, "score": 1.0}], "error": null, "time_sec": 11.01254712510854}
+{"photo_id": 761346797, "boxes": [{"left": 0.32999999999999996, "top": 0.387, "width": 0.228, "height": 0.31299999999999994, "score": 1.0}], "error": null, "time_sec": 6.424388791900128}
+{"photo_id": 761346816, "boxes": [{"left": 0.282, "top": 0.263, "width": 0.35800000000000004, "height": 0.37399999999999994, "score": 1.0}, {"left": 0.847, "top": 0.593, "width": 0.129, "height": 0.152, "score": 1.0}], "error": null, "time_sec": 8.478736999910325}
+{"photo_id": 761362336, "boxes": [{"left": 0.40700000000000003, "top": 0.169, "width": 0.34299999999999997, "height": 0.4079999999999999, "score": 1.0}], "error": null, "time_sec": 8.080115207936615}
+{"photo_id": 761383625, "boxes": [{"left": 0.155, "top": 0.235, "width": 0.566, "height": 0.616, "score": 1.0}], "error": null, "time_sec": 7.019603917142376}
+{"photo_id": 761383669, "boxes": [{"left": 0.35, "top": 0.285, "width": 0.522, "height": 0.56, "score": 1.0}], "error": null, "time_sec": 11.383409332949668}
+{"photo_id": 761383717, "boxes": [{"left": 0.331, "top": 0.18300000000000002, "width": 0.44699999999999995, "height": 0.555, "score": 1.0}], "error": null, "time_sec": 13.665775957982987}
+{"photo_id": 761383748, "boxes": [{"left": 0.183, "top": 0.273, "width": 0.594, "height": 0.575, "score": 1.0}], "error": null, "time_sec": 4.684558833017945}
+{"photo_id": 761383818, "boxes": [{"left": 0.244, "top": 0.199, "width": 0.526, "height": 0.579, "score": 1.0}], "error": null, "time_sec": 21.06133916694671}
+{"photo_id": 761383827, "boxes": [{"left": 0.105, "top": 0.158, "width": 0.622, "height": 0.6489999999999999, "score": 1.0}], "error": null, "time_sec": 9.017263708868995}
+{"photo_id": 761383894, "boxes": [{"left": 0.041, "top": 0.225, "width": 0.404, "height": 0.53, "score": 1.0}], "error": null, "time_sec": 11.281846292084083}
+{"photo_id": 761386447, "boxes": [{"left": 0.448, "top": 0.22, "width": 0.4430000000000001, "height": 0.558, "score": 1.0}], "error": null, "time_sec": 11.09817733289674}
+{"photo_id": 761421803, "boxes": [], "error": null, "time_sec": 4.260353500023484}
+{"photo_id": 761443130, "boxes": [], "error": null, "time_sec": 8.372874208027497}
+{"photo_id": 761473628, "boxes": [{"left": 0.402, "top": 0.148, "width": 0.399, "height": 0.6970000000000001, "score": 1.0}], "error": null, "time_sec": 6.579045542050153}
+{"photo_id": 761475790, "boxes": [{"left": 0.143, "top": 0.261, "width": 0.653, "height": 0.5579999999999999, "score": 1.0}], "error": null, "time_sec": 7.797902874881402}
+{"photo_id": 761479088, "boxes": [{"left": 0.143, "top": 0.055, "width": 0.621, "height": 0.8250000000000001, "score": 1.0}], "error": null, "time_sec": 6.381192042026669}
+{"photo_id": 761480934, "boxes": [{"left": 0.134, "top": 0.261, "width": 0.6290000000000001, "height": 0.44900000000000007, "score": 1.0}], "error": null, "time_sec": 6.947033707983792}
+{"photo_id": 761484844, "boxes": [{"left": 0.14900000000000002, "top": 0.183, "width": 0.591, "height": 0.636, "score": 1.0}], "error": null, "time_sec": 6.953532290877774}
+{"photo_id": 761494688, "boxes": [{"left": 0.305, "top": 0.345, "width": 0.26299999999999996, "height": 0.11000000000000004, "score": 1.0}], "error": null, "time_sec": 7.902918957872316}
+{"photo_id": 761499903, "boxes": [], "error": null, "time_sec": 4.883912124903873}
+{"photo_id": 761505714, "boxes": [], "error": null, "time_sec": 6.045291749993339}
+{"photo_id": 761526308, "boxes": [{"left": 0.07999999999999999, "top": 0.235, "width": 0.8109999999999999, "height": 0.5459999999999999, "score": 1.0}], "error": null, "time_sec": 5.630832375027239}
+{"photo_id": 761526412, "boxes": [{"left": 0.185, "top": 0.158, "width": 0.7060000000000001, "height": 0.709, "score": 1.0}], "error": null, "time_sec": 19.656470417045057}
+{"photo_id": 761558480, "boxes": [], "error": null, "time_sec": 26.236933916807175}
+{"photo_id": 761582085, "boxes": [{"left": 0.222, "top": 0.41800000000000004, "width": 0.528, "height": 0.3839999999999999, "score": 1.0}], "error": null, "time_sec": 12.982381833950058}
+{"photo_id": 761589120, "boxes": [{"left": 0.092, "top": 0.35800000000000004, "width": 0.809, "height": 0.467, "score": 1.0}], "error": null, "time_sec": 11.208869292167947}
+{"photo_id": 761589438, "boxes": [{"left": 0.295, "top": 0.067, "width": 0.33, "height": 0.864, "score": 1.0}], "error": null, "time_sec": 9.933032792061567}
+{"photo_id": 761596666, "boxes": [{"left": 0.333, "top": 0.383, "width": 0.333, "height": 0.27199999999999996, "score": 1.0}], "error": null, "time_sec": 11.01670700008981}
+{"photo_id": 761604454, "boxes": [{"left": 0.405, "top": 0.27999999999999997, "width": 0.16999999999999996, "height": 0.36000000000000004, "score": 1.0}], "error": null, "time_sec": 9.530842125182971}
+{"photo_id": 761662522, "boxes": [{"left": 0.247, "top": 0.202, "width": 0.43100000000000005, "height": 0.44300000000000006, "score": 1.0}], "error": null, "time_sec": 9.1235912500415}
+{"photo_id": 761664025, "boxes": [{"left": 0.207, "top": 0.267, "width": 0.6110000000000001, "height": 0.41000000000000003, "score": 1.0}], "error": null, "time_sec": 8.92586070788093}
+{"photo_id": 761713072, "boxes": [{"left": 0.223, "top": 0.373, "width": 0.5820000000000001, "height": 0.37200000000000005, "score": 1.0}], "error": null, "time_sec": 9.336418916005641}
+{"photo_id": 761713711, "boxes": [{"left": 0.24200000000000002, "top": 0.112, "width": 0.567, "height": 0.759, "score": 1.0}], "error": null, "time_sec": 8.842411083867773}
+{"photo_id": 761722213, "boxes": [{"left": 0.3, "top": 0.273, "width": 0.319, "height": 0.354, "score": 1.0}], "error": null, "time_sec": 10.562313625123352}
+{"photo_id": 761722331, "boxes": [{"left": 0.222, "top": 0.325, "width": 0.214, "height": 0.312, "score": 1.0}], "error": null, "time_sec": 10.5816788750235}
+{"photo_id": 761724006, "boxes": [{"left": 0.435, "top": 0.342, "width": 0.08500000000000002, "height": 0.198, "score": 1.0}], "error": null, "time_sec": 15.268009041901678}
+{"photo_id": 761726737, "boxes": [{"left": 0.095, "top": 0.0, "width": 0.663, "height": 0.862, "score": 1.0}], "error": null, "time_sec": 11.452320584096014}
+{"photo_id": 761770613, "boxes": [{"left": 0.212, "top": 0.308, "width": 0.5219999999999999, "height": 0.38999999999999996, "score": 1.0}], "error": null, "time_sec": 8.344786208122969}
+{"photo_id": 761770742, "boxes": [{"left": 0.291, "top": 0.21, "width": 0.552, "height": 0.605, "score": 1.0}], "error": null, "time_sec": 9.856886625057086}
+{"photo_id": 761770863, "boxes": [{"left": 0.39499999999999996, "top": 0.348, "width": 0.19900000000000004, "height": 0.30700000000000005, "score": 1.0}], "error": null, "time_sec": 9.679633209016174}
+{"photo_id": 761773075, "boxes": [{"left": 0.037, "top": 0.26, "width": 0.908, "height": 0.4749999999999999, "score": 1.0}], "error": null, "time_sec": 3.498155833221972}
+{"photo_id": 761781912, "boxes": [{"left": 0.212, "top": 0.153, "width": 0.623, "height": 0.7140000000000001, "score": 1.0}], "error": null, "time_sec": 6.511970208957791}
+{"photo_id": 761783794, "boxes": [{"left": 0.019, "top": 0.327, "width": 0.9570000000000001, "height": 0.288, "score": 1.0}], "error": null, "time_sec": 6.045876249903813}
+{"photo_id": 761792971, "boxes": [{"left": 0.298, "top": 0.24, "width": 0.26999999999999996, "height": 0.291, "score": 1.0}], "error": null, "time_sec": 6.316600417019799}
+{"photo_id": 761793314, "boxes": [], "error": null, "time_sec": 4.457027915865183}
+{"photo_id": 761803130, "boxes": [{"left": 0.285, "top": 0.34299999999999997, "width": 0.24800000000000005, "height": 0.23600000000000002, "score": 1.0}], "error": null, "time_sec": 7.1761514998506755}
+{"photo_id": 761828886, "boxes": [{"left": 0.20299999999999999, "top": 0.355, "width": 0.585, "height": 0.403, "score": 1.0}], "error": null, "time_sec": 7.522220333106816}
+{"photo_id": 761832401, "boxes": [{"left": 0.164, "top": 0.175, "width": 0.6309999999999999, "height": 0.6140000000000001, "score": 1.0}], "error": null, "time_sec": 7.02236466598697}
+{"photo_id": 761833169, "boxes": [], "error": null, "time_sec": 4.396280833054334}
+{"photo_id": 761834077, "boxes": [{"left": 0.155, "top": 0.181, "width": 0.773, "height": 0.614, "score": 1.0}], "error": null, "time_sec": 6.20413391594775}
+{"photo_id": 761850623, "boxes": [{"left": 0.202, "top": 0.293, "width": 0.7160000000000001, "height": 0.505, "score": 1.0}], "error": null, "time_sec": 7.660701291868463}
+{"photo_id": 761853118, "boxes": [], "error": null, "time_sec": 4.966173459077254}
+{"photo_id": 761864040, "boxes": [{"left": 0.038, "top": 0.248, "width": 0.943, "height": 0.43500000000000005, "score": 1.0}], "error": null, "time_sec": 7.010088041890413}
+{"photo_id": 761866417, "boxes": [{"left": 0.188, "top": 0.10700000000000001, "width": 0.524, "height": 0.7759999999999999, "score": 1.0}], "error": null, "time_sec": 7.81747612496838}
+{"photo_id": 761882503, "boxes": [{"left": 0.217, "top": 0.055, "width": 0.5599999999999999, "height": 0.808, "score": 1.0}], "error": null, "time_sec": 6.918328291969374}
+{"photo_id": 761884777, "boxes": [{"left": 0.085, "top": 0.0, "width": 0.86, "height": 1.0, "score": 1.0}], "error": null, "time_sec": 7.584642041940242}
+{"photo_id": 761897547, "boxes": [{"left": 0.057, "top": 0.169, "width": 0.651, "height": 0.6589999999999999, "score": 1.0}], "error": null, "time_sec": 7.714115625014529}
+{"photo_id": 761914588, "boxes": [{"left": 0.27, "top": 0.156, "width": 0.473, "height": 0.43099999999999994, "score": 1.0}], "error": null, "time_sec": 7.402240833034739}
+{"photo_id": 761918617, "boxes": [], "error": null, "time_sec": 5.438056374900043}
+{"photo_id": 761939599, "boxes": [{"left": 0.158, "top": 0.282, "width": 0.6970000000000001, "height": 0.343, "score": 1.0}], "error": null, "time_sec": 10.298947499832138}
+{"photo_id": 761978996, "boxes": [{"left": 0.107, "top": 0.07100000000000001, "width": 0.7499999999999999, "height": 0.8200000000000001, "score": 1.0}], "error": null, "time_sec": 6.559628125047311}
+{"photo_id": 761980754, "boxes": [], "error": null, "time_sec": 7.5079272501170635}
+{"photo_id": 761980784, "boxes": [{"left": 0.292, "top": 0.107, "width": 0.38500000000000006, "height": 0.71, "score": 1.0}], "error": null, "time_sec": 6.377704167040065}
+{"photo_id": 761988032, "boxes": [{"left": 0.045000000000000005, "top": 0.129, "width": 0.924, "height": 0.786, "score": 1.0}], "error": null, "time_sec": 6.556889333995059}
+{"photo_id": 762005642, "boxes": [{"left": 0.18999999999999997, "top": 0.285, "width": 0.6240000000000001, "height": 0.457, "score": 1.0}], "error": null, "time_sec": 6.59108666703105}
+{"photo_id": 762012832, "boxes": [{"left": 0.143, "top": 0.16799999999999998, "width": 0.43699999999999994, "height": 0.5069999999999999, "score": 1.0}], "error": null, "time_sec": 6.484743833076209}
+{"photo_id": 762052670, "boxes": [], "error": null, "time_sec": 4.5470788748934865}
+{"photo_id": 762072266, "boxes": [{"left": 0.14, "top": 0.21200000000000002, "width": 0.718, "height": 0.4929999999999999, "score": 1.0}], "error": null, "time_sec": 6.073969417018816}
+{"photo_id": 762077565, "boxes": [{"left": 0.291, "top": 0.125, "width": 0.38200000000000006, "height": 0.692, "score": 1.0}], "error": null, "time_sec": 6.014549040934071}
+{"photo_id": 762082251, "boxes": [{"left": 0.25, "top": 0.257, "width": 0.556, "height": 0.32199999999999995, "score": 1.0}], "error": null, "time_sec": 6.685675667133182}
+{"photo_id": 762098396, "boxes": [{"left": 0.193, "top": 0.156, "width": 0.706, "height": 0.5039999999999999, "score": 1.0}], "error": null, "time_sec": 6.480754625052214}
+{"photo_id": 762098881, "boxes": [{"left": 0.36700000000000005, "top": 0.357, "width": 0.25099999999999995, "height": 0.278, "score": 1.0}], "error": null, "time_sec": 8.273599833017215}
+{"photo_id": 762102472, "boxes": [{"left": 0.254, "top": 0.162, "width": 0.577, "height": 0.7449999999999999, "score": 1.0}], "error": null, "time_sec": 6.363268540939316}
+{"photo_id": 762102777, "boxes": [{"left": 0.388, "top": 0.218, "width": 0.25, "height": 0.61, "score": 1.0}], "error": null, "time_sec": 6.167703833896667}
+{"photo_id": 762105409, "boxes": [{"left": 0.235, "top": 0.17500000000000002, "width": 0.55, "height": 0.637, "score": 1.0}], "error": null, "time_sec": 6.3289244580082595}
+{"photo_id": 762110512, "boxes": [{"left": 0.419, "top": 0.444, "width": 0.22900000000000004, "height": 0.276, "score": 1.0}], "error": null, "time_sec": 6.9549758329521865}
+{"photo_id": 762125600, "boxes": [{"left": 0.335, "top": 0.32499999999999996, "width": 0.305, "height": 0.319, "score": 1.0}], "error": null, "time_sec": 6.656015082960948}
+{"photo_id": 762138814, "boxes": [{"left": 0.165, "top": 0.209, "width": 0.285, "height": 0.186, "score": 1.0}], "error": null, "time_sec": 6.269036374986172}
+{"photo_id": 762151539, "boxes": [{"left": 0.312, "top": 0.112, "width": 0.34600000000000003, "height": 0.643, "score": 1.0}], "error": null, "time_sec": 6.588546457933262}
+{"photo_id": 762181969, "boxes": [], "error": null, "time_sec": 5.310189291834831}
+{"photo_id": 762197262, "boxes": [{"left": 0.23399999999999999, "top": 0.298, "width": 0.49100000000000005, "height": 0.4580000000000001, "score": 1.0}], "error": null, "time_sec": 4.644583667162806}
+{"photo_id": 762224488, "boxes": [{"left": 0.165, "top": 0.18, "width": 0.69, "height": 0.522, "score": 1.0}], "error": null, "time_sec": 7.51235333411023}
+{"photo_id": 762238129, "boxes": [{"left": 0.125, "top": 0.238, "width": 0.754, "height": 0.5619999999999999, "score": 1.0}], "error": null, "time_sec": 6.460409332998097}
+{"photo_id": 762249812, "boxes": [], "error": null, "time_sec": 4.353098833933473}
+{"photo_id": 762258001, "boxes": [], "error": null, "time_sec": 4.122077958192676}
+{"photo_id": 762258433, "boxes": [{"left": 0.009, "top": 0.152, "width": 0.986, "height": 0.651, "score": 1.0}], "error": null, "time_sec": 6.0104926659259945}
+{"photo_id": 762264076, "boxes": [{"left": 0.319, "top": 0.298, "width": 0.421, "height": 0.43700000000000006, "score": 1.0}], "error": null, "time_sec": 11.206976582994685}
+{"photo_id": 762312198, "boxes": [], "error": null, "time_sec": 4.027238999959081}
+{"photo_id": 762322057, "boxes": [{"left": 0.162, "top": 0.11200000000000002, "width": 0.42499999999999993, "height": 0.703, "score": 1.0}], "error": null, "time_sec": 6.22377762501128}
+{"photo_id": 762322081, "boxes": [{"left": 0.183, "top": 0.417, "width": 0.42899999999999994, "height": 0.335, "score": 1.0}], "error": null, "time_sec": 6.215746000176296}
+{"photo_id": 762339108, "boxes": [{"left": 0.418, "top": 0.305, "width": 0.189, "height": 0.345, "score": 1.0}], "error": null, "time_sec": 8.551607582950965}
+{"photo_id": 762339277, "boxes": [{"left": 0.422, "top": 0.363, "width": 0.20800000000000002, "height": 0.262, "score": 1.0}], "error": null, "time_sec": 6.6658386250492185}
+{"photo_id": 762373286, "boxes": [{"left": 0.44999999999999996, "top": 0.318, "width": 0.438, "height": 0.22400000000000003, "score": 1.0}], "error": null, "time_sec": 6.315072875004262}
+{"photo_id": 762375772, "boxes": [], "error": null, "time_sec": 3.838903875090182}
+{"photo_id": 762392674, "boxes": [{"left": 0.36, "top": 0.388, "width": 0.22899999999999998, "height": 0.18699999999999994, "score": 1.0}], "error": null, "time_sec": 6.489566082833335}
+{"photo_id": 762411961, "boxes": [], "error": null, "time_sec": 4.3358257920481265}
+{"photo_id": 762417526, "boxes": [], "error": null, "time_sec": 4.201117125106975}
+{"photo_id": 762418100, "boxes": [{"left": 0.045, "top": 0.117, "width": 0.9149999999999999, "height": 0.828, "score": 1.0}], "error": null, "time_sec": 6.155930208042264}
+{"photo_id": 762478784, "boxes": [], "error": null, "time_sec": 3.931960750138387}
+{"photo_id": 762481424, "boxes": [{"left": 0.056999999999999995, "top": 0.134, "width": 0.87, "height": 0.796, "score": 1.0}], "error": null, "time_sec": 6.468342874897644}
+{"photo_id": 762482601, "boxes": [], "error": null, "time_sec": 3.8430954578798264}
+{"photo_id": 762498885, "boxes": [{"left": 0.257, "top": 0.288, "width": 0.457, "height": 0.567, "score": 1.0}], "error": null, "time_sec": 6.533053916878998}
+{"photo_id": 762517549, "boxes": [{"left": 0.28, "top": 0.363, "width": 0.125, "height": 0.12200000000000004, "score": 1.0}], "error": null, "time_sec": 6.471045291982591}
+{"photo_id": 762517553, "boxes": [{"left": 0.48, "top": 0.18500000000000003, "width": 0.118, "height": 0.23999999999999996, "score": 1.0}], "error": null, "time_sec": 7.017565875081345}
+{"photo_id": 762517963, "boxes": [{"left": 0.26, "top": 0.297, "width": 0.247, "height": 0.19099999999999998, "score": 1.0}], "error": null, "time_sec": 6.520400957902893}
+{"photo_id": 762525008, "boxes": [], "error": null, "time_sec": 4.734413957921788}
+{"photo_id": 762538109, "boxes": [{"left": 0.267, "top": 0.268, "width": 0.391, "height": 0.369, "score": 1.0}], "error": null, "time_sec": 7.588825999991968}
+{"photo_id": 762555902, "boxes": [{"left": 0.217, "top": 0.055, "width": 0.345, "height": 0.8899999999999999, "score": 1.0}], "error": null, "time_sec": 7.393367708893493}
+{"photo_id": 762567381, "boxes": [{"left": 0.157, "top": 0.302, "width": 0.8069999999999999, "height": 0.6799999999999999, "score": 1.0}], "error": null, "time_sec": 7.4884642087854445}
+{"photo_id": 762598738, "boxes": [{"left": 0.158, "top": 0.002, "width": 0.68, "height": 0.918, "score": 1.0}], "error": null, "time_sec": 6.603976208018139}
+{"photo_id": 762622379, "boxes": [{"left": 0.328, "top": 0.051, "width": 0.449, "height": 0.874, "score": 1.0}], "error": null, "time_sec": 6.346627207938582}
+{"photo_id": 762631844, "boxes": [{"left": 0.26, "top": 0.148, "width": 0.381, "height": 0.44899999999999995, "score": 1.0}], "error": null, "time_sec": 6.167893416946754}
+{"photo_id": 762645146, "boxes": [], "error": null, "time_sec": 5.270434875041246}
+{"photo_id": 762647369, "boxes": [{"left": 0.315, "top": 0.445, "width": 0.11500000000000003, "height": 0.20400000000000001, "score": 1.0}], "error": null, "time_sec": 6.831701749935746}
+{"photo_id": 762648669, "boxes": [{"left": 0.148, "top": 0.325, "width": 0.44, "height": 0.38399999999999995, "score": 1.0}], "error": null, "time_sec": 6.804037333931774}
+{"photo_id": 762655060, "boxes": [{"left": 0.32, "top": 0.427, "width": 0.21800000000000005, "height": 0.201, "score": 1.0}], "error": null, "time_sec": 6.400199291994795}
+{"photo_id": 762657076, "boxes": [{"left": 0.125, "top": 0.155, "width": 0.703, "height": 0.688, "score": 1.0}], "error": null, "time_sec": 6.4724687919951975}
+{"photo_id": 762657402, "boxes": [], "error": null, "time_sec": 4.1943376660346985}
+{"photo_id": 762666364, "boxes": [{"left": 0.208, "top": 0.265, "width": 0.433, "height": 0.365, "score": 1.0}], "error": null, "time_sec": 6.433560374891385}
+{"photo_id": 762672418, "boxes": [{"left": 0.34, "top": 0.441, "width": 0.11999999999999995, "height": 0.10000000000000003, "score": 1.0}], "error": null, "time_sec": 6.376905374927446}
+{"photo_id": 762679766, "boxes": [{"left": 0.538, "top": 0.552, "width": 0.04399999999999996, "height": 0.03299999999999992, "score": 1.0}], "error": null, "time_sec": 6.415030291071162}
+{"photo_id": 762682358, "boxes": [{"left": 0.268, "top": 0.17500000000000002, "width": 0.534, "height": 0.49999999999999994, "score": 1.0}], "error": null, "time_sec": 6.498406333150342}
+{"photo_id": 762685653, "boxes": [{"left": 0.18799999999999997, "top": 0.314, "width": 0.5459999999999999, "height": 0.456, "score": 1.0}], "error": null, "time_sec": 6.3712587498594075}
+{"photo_id": 762688864, "boxes": [{"left": 0.421, "top": 0.383, "width": 0.172, "height": 0.244, "score": 1.0}], "error": null, "time_sec": 6.353402459062636}
+{"photo_id": 762688897, "boxes": [{"left": 0.448, "top": 0.44400000000000006, "width": 0.087, "height": 0.114, "score": 1.0}], "error": null, "time_sec": 6.477655833121389}
+{"photo_id": 762708540, "boxes": [{"left": 0.33499999999999996, "top": 0.259, "width": 0.35600000000000004, "height": 0.398, "score": 1.0}], "error": null, "time_sec": 6.306048959027976}
+{"photo_id": 762719515, "boxes": [{"left": 0.138, "top": 0.18, "width": 0.6809999999999999, "height": 0.6419999999999999, "score": 1.0}], "error": null, "time_sec": 6.33881187485531}
+{"photo_id": 762728314, "boxes": [{"left": 0.208, "top": 0.138, "width": 0.46900000000000003, "height": 0.474, "score": 1.0}, {"left": 0.3, "top": 0.511, "width": 0.407, "height": 0.28, "score": 1.0}], "error": null, "time_sec": 8.104556791950017}
+{"photo_id": 762730475, "boxes": [{"left": 0.017, "top": 0.17800000000000002, "width": 0.955, "height": 0.7939999999999999, "score": 1.0}], "error": null, "time_sec": 8.314345417078584}
+{"photo_id": 762745202, "boxes": [{"left": 0.155, "top": 0.245, "width": 0.803, "height": 0.40700000000000003, "score": 1.0}], "error": null, "time_sec": 6.3593174170237035}
+{"photo_id": 762745752, "boxes": [], "error": null, "time_sec": 4.593963958090171}
+{"photo_id": 762749262, "boxes": [{"left": 0.05, "top": 0.497, "width": 0.645, "height": 0.33599999999999997, "score": 1.0}], "error": null, "time_sec": 7.311747082974762}
+{"photo_id": 762749691, "boxes": [], "error": null, "time_sec": 4.740279374876991}
+{"photo_id": 762750567, "boxes": [{"left": 0.001, "top": 0.375, "width": 0.897, "height": 0.34500000000000003, "score": 1.0}], "error": null, "time_sec": 5.940917334053665}
+{"photo_id": 762752426, "boxes": [], "error": null, "time_sec": 5.547444666968659}
+{"photo_id": 762755243, "boxes": [], "error": null, "time_sec": 4.110278166132048}
+{"photo_id": 762789516, "boxes": [], "error": null, "time_sec": 5.468743917066604}
+{"photo_id": 762790405, "boxes": [{"left": 0.33, "top": 0.39799999999999996, "width": 0.323, "height": 0.274, "score": 1.0}], "error": null, "time_sec": 6.354339124867693}
+{"photo_id": 762794151, "boxes": [], "error": null, "time_sec": 4.182859916938469}
+{"photo_id": 762800660, "boxes": [{"left": 0.348, "top": 0.27499999999999997, "width": 0.325, "height": 0.389, "score": 1.0}], "error": null, "time_sec": 6.060053333174437}
+{"photo_id": 762803177, "boxes": [{"left": 0.271, "top": 0.552, "width": 0.132, "height": 0.15999999999999998, "score": 1.0}], "error": null, "time_sec": 6.055721583077684}
+{"photo_id": 762803227, "boxes": [{"left": 0.398, "top": 0.313, "width": 0.20399999999999996, "height": 0.28700000000000003, "score": 1.0}], "error": null, "time_sec": 6.526881499914452}
+{"photo_id": 762803332, "boxes": [], "error": null, "time_sec": 4.35458845901303}
+{"photo_id": 762803575, "boxes": [{"left": 0.342, "top": 0.302, "width": 0.21600000000000003, "height": 0.37899999999999995, "score": 1.0}], "error": null, "time_sec": 6.266073290957138}
+{"photo_id": 762803716, "boxes": [{"left": 0.313, "top": 0.231, "width": 0.27399999999999997, "height": 0.529, "score": 1.0}], "error": null, "time_sec": 6.046265082899481}
+{"photo_id": 762806666, "boxes": [{"left": 0.107, "top": 0.092, "width": 0.8, "height": 0.8130000000000001, "score": 1.0}], "error": null, "time_sec": 6.750704332953319}
+{"photo_id": 762812854, "boxes": [], "error": null, "time_sec": 4.126168125076219}
+{"photo_id": 762820781, "boxes": [{"left": 0.14, "top": 0.20800000000000002, "width": 0.5549999999999999, "height": 0.45000000000000007, "score": 1.0}], "error": null, "time_sec": 6.062342874938622}
+{"photo_id": 762826707, "boxes": [], "error": null, "time_sec": 4.0102679170668125}
+{"photo_id": 762832265, "boxes": [{"left": 0.36, "top": 0.131, "width": 0.34299999999999997, "height": 0.644, "score": 1.0}], "error": null, "time_sec": 8.089379457989708}
+{"photo_id": 762835197, "boxes": [], "error": null, "time_sec": 4.478217458119616}
+{"photo_id": 762871702, "boxes": [{"left": 0.22499999999999998, "top": 0.11399999999999999, "width": 0.56, "height": 0.544, "score": 1.0}], "error": null, "time_sec": 7.829658417031169}
+{"photo_id": 762881643, "boxes": [], "error": null, "time_sec": 5.011968458071351}
+{"photo_id": 762928498, "boxes": [], "error": null, "time_sec": 4.152446250198409}
+{"photo_id": 762931036, "boxes": [], "error": null, "time_sec": 5.393194874981418}
+{"photo_id": 762952041, "boxes": [{"left": 0.13, "top": 0.117, "width": 0.745, "height": 0.865, "score": 1.0}], "error": null, "time_sec": 7.714203374926001}
+{"photo_id": 762953035, "boxes": [], "error": null, "time_sec": 4.358607457950711}
+{"photo_id": 762957220, "boxes": [{"left": 0.338, "top": 0.152, "width": 0.41999999999999993, "height": 0.6729999999999999, "score": 1.0}], "error": null, "time_sec": 9.499974417034537}
+{"photo_id": 762968113, "boxes": [], "error": null, "time_sec": 4.484702208079398}
+{"photo_id": 762972830, "boxes": [], "error": null, "time_sec": 4.1762768749613315}
+{"photo_id": 763006316, "boxes": [], "error": null, "time_sec": 4.161387499887496}
+{"photo_id": 763006734, "boxes": [], "error": null, "time_sec": 3.8250548341311514}
+{"photo_id": 763006809, "boxes": [], "error": null, "time_sec": 4.4631329998373985}
+{"photo_id": 763012984, "boxes": [{"left": 0.245, "top": 0.178, "width": 0.5900000000000001, "height": 0.524, "score": 1.0}], "error": null, "time_sec": 6.997120999963954}
+{"photo_id": 763017031, "boxes": [{"left": 0.268, "top": 0.428, "width": 0.49999999999999994, "height": 0.284, "score": 1.0}], "error": null, "time_sec": 6.716553500154987}
+{"photo_id": 763017139, "boxes": [{"left": 0.248, "top": 0.328, "width": 0.64, "height": 0.444, "score": 1.0}], "error": null, "time_sec": 6.311237334040925}
+{"photo_id": 763017713, "boxes": [], "error": null, "time_sec": 3.9235498749185354}
+{"photo_id": 763022684, "boxes": [], "error": null, "time_sec": 4.180724333040416}
+{"photo_id": 763026659, "boxes": [{"left": 0.46900000000000003, "top": 0.453, "width": 0.07899999999999996, "height": 0.09500000000000003, "score": 1.0}], "error": null, "time_sec": 6.244502999819815}
+{"photo_id": 763029167, "boxes": [{"left": 0.414, "top": 0.406, "width": 0.274, "height": 0.239, "score": 1.0}], "error": null, "time_sec": 6.261216957820579}
+{"photo_id": 763029596, "boxes": [{"left": 0.258, "top": 0.355, "width": 0.49399999999999994, "height": 0.32000000000000006, "score": 1.0}], "error": null, "time_sec": 6.246803292073309}
+{"photo_id": 763034625, "boxes": [], "error": null, "time_sec": 4.174212166806683}
+{"photo_id": 763043478, "boxes": [{"left": 0.209, "top": 0.205, "width": 0.5730000000000001, "height": 0.533, "score": 1.0}], "error": null, "time_sec": 6.4019068328198045}
+{"photo_id": 763050607, "boxes": [{"left": 0.25, "top": 0.12, "width": 0.4749999999999999, "height": 0.741, "score": 1.0}], "error": null, "time_sec": 6.340582667151466}
+{"photo_id": 763057645, "boxes": [{"left": 0.208, "top": 0.21999999999999997, "width": 0.667, "height": 0.6449999999999999, "score": 1.0}], "error": null, "time_sec": 6.183644166914746}
+{"photo_id": 763066715, "boxes": [{"left": 0.438, "top": 0.412, "width": 0.12000000000000005, "height": 0.17800000000000002, "score": 1.0}], "error": null, "time_sec": 6.3709461248945445}
+{"photo_id": 763068051, "boxes": [], "error": null, "time_sec": 4.136924375081435}
+{"photo_id": 763070182, "boxes": [], "error": null, "time_sec": 4.2048647499177605}
+{"photo_id": 763070268, "boxes": [{"left": 0.458, "top": 0.427, "width": 0.07699999999999996, "height": 0.11500000000000005, "score": 1.0}], "error": null, "time_sec": 7.724665499990806}
+{"photo_id": 763070275, "boxes": [{"left": 0.393, "top": 0.375, "width": 0.19599999999999995, "height": 0.17299999999999996, "score": 1.0}], "error": null, "time_sec": 6.453416417120025}
+{"photo_id": 763103572, "boxes": [{"left": 0.335, "top": 0.408, "width": 0.24499999999999997, "height": 0.19200000000000006, "score": 1.0}], "error": null, "time_sec": 4.129925834015012}
+{"photo_id": 763114695, "boxes": [{"left": 0.314, "top": 0.225, "width": 0.2740000000000001, "height": 0.42, "score": 1.0}], "error": null, "time_sec": 3.598394582979381}
+{"photo_id": 763116769, "boxes": [{"left": 0.0, "top": 0.2, "width": 0.9720000000000001, "height": 0.7110000000000001, "score": 1.0}], "error": null, "time_sec": 8.422556540928781}
+{"photo_id": 763123380, "boxes": [{"left": 0.305, "top": 0.35500000000000004, "width": 0.40199999999999997, "height": 0.33299999999999996, "score": 1.0}], "error": null, "time_sec": 5.528344040969387}
+{"photo_id": 763130445, "boxes": [{"left": 0.35800000000000004, "top": 0.325, "width": 0.49999999999999994, "height": 0.21300000000000002, "score": 1.0}], "error": null, "time_sec": 9.207557499874383}
+{"photo_id": 763147045, "boxes": [], "error": null, "time_sec": 4.3436453328467906}
+{"photo_id": 763159094, "boxes": [{"left": 0.388, "top": 0.383, "width": 0.18699999999999994, "height": 0.125, "score": 1.0}], "error": null, "time_sec": 7.952841375023127}
+{"photo_id": 763174623, "boxes": [], "error": null, "time_sec": 6.552958582993597}
+{"photo_id": 763187230, "boxes": [{"left": 0.218, "top": 0.317, "width": 0.45, "height": 0.27099999999999996, "score": 1.0}], "error": null, "time_sec": 7.937711250036955}
+{"photo_id": 763231284, "boxes": [], "error": null, "time_sec": 4.194776457967237}
+{"photo_id": 763233834, "boxes": [], "error": null, "time_sec": 4.224373041884974}
+{"photo_id": 763234057, "boxes": [{"left": 0.105, "top": 0.16499999999999998, "width": 0.895, "height": 0.654, "score": 1.0}], "error": null, "time_sec": 6.578151582973078}
+{"photo_id": 763234115, "boxes": [{"left": 0.293, "top": 0.189, "width": 0.429, "height": 0.513, "score": 1.0}], "error": null, "time_sec": 7.156608834164217}
+{"photo_id": 763237909, "boxes": [{"left": 0.229, "top": 0.15799999999999997, "width": 0.483, "height": 0.659, "score": 1.0}], "error": null, "time_sec": 6.155618750024587}
+{"photo_id": 763266951, "boxes": [{"left": 0.205, "top": 0.338, "width": 0.44999999999999996, "height": 0.25499999999999995, "score": 1.0}], "error": null, "time_sec": 6.2995138328988105}
+{"photo_id": 763266970, "boxes": [{"left": 0.28300000000000003, "top": 0.385, "width": 0.517, "height": 0.19999999999999996, "score": 1.0}], "error": null, "time_sec": 5.9181841250974685}
+{"photo_id": 763267051, "boxes": [], "error": null, "time_sec": 3.7669153751339763}
+{"photo_id": 763267101, "boxes": [{"left": 0.20800000000000002, "top": 0.45, "width": 0.41700000000000004, "height": 0.13499999999999995, "score": 1.0}], "error": null, "time_sec": 5.946435458026826}
+{"photo_id": 763267282, "boxes": [{"left": 0.4, "top": 0.475, "width": 0.18499999999999994, "height": 0.14500000000000002, "score": 1.0}], "error": null, "time_sec": 6.254641042090952}
+{"photo_id": 763270479, "boxes": [], "error": null, "time_sec": 4.760413417126983}
+{"photo_id": 763283647, "boxes": [], "error": null, "time_sec": 5.794767584186047}
+{"photo_id": 763289424, "boxes": [], "error": null, "time_sec": 4.487464542035013}
+{"photo_id": 763294595, "boxes": [{"left": 0.252, "top": 0.308, "width": 0.473, "height": 0.307, "score": 1.0}], "error": null, "time_sec": 6.585749583085999}
+{"photo_id": 763307895, "boxes": [{"left": 0.238, "top": 0.20099999999999998, "width": 0.532, "height": 0.7140000000000001, "score": 1.0}], "error": null, "time_sec": 6.5301160828676075}
+{"photo_id": 763323182, "boxes": [{"left": 0.293, "top": 0.22, "width": 0.54, "height": 0.43500000000000005, "score": 1.0}], "error": null, "time_sec": 6.943711540894583}
+{"photo_id": 763338730, "boxes": [{"left": 0.083, "top": 0.375, "width": 0.65, "height": 0.29600000000000004, "score": 1.0}], "error": null, "time_sec": 6.726456250064075}
+{"photo_id": 763338918, "boxes": [{"left": 0.32, "top": 0.165, "width": 0.3, "height": 0.533, "score": 1.0}], "error": null, "time_sec": 5.643049624981359}
+{"photo_id": 763355735, "boxes": [{"left": 0.277, "top": 0.182, "width": 0.45499999999999996, "height": 0.651, "score": 1.0}], "error": null, "time_sec": 7.123694041045383}
+{"photo_id": 763355810, "boxes": [{"left": 0.438, "top": 0.34, "width": 0.15699999999999997, "height": 0.25499999999999995, "score": 1.0}], "error": null, "time_sec": 6.857452041935176}
+{"photo_id": 763357290, "boxes": [], "error": null, "time_sec": 5.203569208038971}
+{"photo_id": 763357868, "boxes": [], "error": null, "time_sec": 4.320739916991442}
+{"photo_id": 763358130, "boxes": [], "error": null, "time_sec": 1.7228182079270482}
+{"photo_id": 763358332, "boxes": [{"left": 0.183, "top": 0.189, "width": 0.489, "height": 0.591, "score": 1.0}], "error": null, "time_sec": 4.681689584162086}
+{"photo_id": 763359115, "boxes": [], "error": null, "time_sec": 3.688425292028114}
+{"photo_id": 763359730, "boxes": [], "error": null, "time_sec": 4.620975583093241}
+{"photo_id": 763364602, "boxes": [{"left": 0.327, "top": 0.298, "width": 0.39299999999999996, "height": 0.4579999999999999, "score": 1.0}], "error": null, "time_sec": 6.597450791159645}
+{"photo_id": 763387343, "boxes": [], "error": null, "time_sec": 4.138665291015059}
+{"photo_id": 763399516, "boxes": [{"left": 0.162, "top": 0.001, "width": 0.647, "height": 0.897, "score": 1.0}], "error": null, "time_sec": 6.557815458159894}
+{"photo_id": 763402375, "boxes": [{"left": 0.33799999999999997, "top": 0.308, "width": 0.29900000000000004, "height": 0.44399999999999995, "score": 1.0}], "error": null, "time_sec": 6.059753000037745}
+{"photo_id": 763402695, "boxes": [], "error": null, "time_sec": 4.0714762499555945}
+{"photo_id": 763405204, "boxes": [], "error": null, "time_sec": 4.549230458913371}
+{"photo_id": 763418261, "boxes": [], "error": null, "time_sec": 3.962855082936585}
+{"photo_id": 763418285, "boxes": [{"left": 0.214, "top": 0.315, "width": 0.37, "height": 0.292, "score": 1.0}], "error": null, "time_sec": 6.073979292064905}
+{"photo_id": 763424080, "boxes": [{"left": 0.225, "top": 0.258, "width": 0.538, "height": 0.5120000000000001, "score": 1.0}], "error": null, "time_sec": 6.506454166024923}
+{"photo_id": 763438480, "boxes": [], "error": null, "time_sec": 6.308405166957527}
+{"photo_id": 763441884, "boxes": [], "error": null, "time_sec": 4.389051915844902}
+{"photo_id": 763444693, "boxes": [{"left": 0.444, "top": 0.517, "width": 0.11199999999999995, "height": 0.09199999999999997, "score": 1.0}], "error": null, "time_sec": 6.317966333124787}
+{"photo_id": 763467683, "boxes": [], "error": null, "time_sec": 5.435813500080258}
+{"photo_id": 763471332, "boxes": [{"left": 0.134, "top": 0.091, "width": 0.624, "height": 0.527, "score": 1.0}], "error": null, "time_sec": 6.995755041949451}
+{"photo_id": 763480025, "boxes": [{"left": 0.308, "top": 0.277, "width": 0.24200000000000005, "height": 0.15499999999999997, "score": 1.0}], "error": null, "time_sec": 7.338597874855623}
+{"photo_id": 763480400, "boxes": [], "error": null, "time_sec": 5.230403832858428}
+{"photo_id": 763485227, "boxes": [], "error": null, "time_sec": 4.256373959127814}
+{"photo_id": 763492535, "boxes": [{"left": 0.182, "top": 0.308, "width": 0.6739999999999999, "height": 0.40700000000000003, "score": 1.0}], "error": null, "time_sec": 8.261507333023474}
+{"photo_id": 763493232, "boxes": [{"left": 0.105, "top": 0.327, "width": 0.788, "height": 0.445, "score": 1.0}], "error": null, "time_sec": 6.425672292010859}
+{"photo_id": 763501152, "boxes": [{"left": 0.255, "top": 0.283, "width": 0.543, "height": 0.4020000000000001, "score": 1.0}], "error": null, "time_sec": 6.668421958107501}
+{"photo_id": 763509185, "boxes": [{"left": 0.194, "top": 0.208, "width": 0.41300000000000003, "height": 0.375, "score": 1.0}], "error": null, "time_sec": 8.396656417055055}
+{"photo_id": 763514959, "boxes": [], "error": null, "time_sec": 4.585965917212889}
+{"photo_id": 763522046, "boxes": [], "error": null, "time_sec": 6.561014290899038}
+{"photo_id": 763530754, "boxes": [{"left": 0.377, "top": 0.372, "width": 0.18100000000000005, "height": 0.07800000000000001, "score": 1.0}, {"left": 0.578, "top": 0.418, "width": 0.11699999999999999, "height": 0.09700000000000003, "score": 1.0}], "error": null, "time_sec": 8.050102999899536}
+{"photo_id": 763533454, "boxes": [], "error": null, "time_sec": 2.798975749872625}
+{"photo_id": 763575894, "boxes": [{"left": 0.208, "top": 0.502, "width": 0.19200000000000003, "height": 0.126, "score": 1.0}], "error": null, "time_sec": 9.114404374966398}
+{"photo_id": 763579911, "boxes": [], "error": null, "time_sec": 5.750007916940376}
+{"photo_id": 763586790, "boxes": [{"left": 0.455, "top": 0.508, "width": 0.05299999999999999, "height": 0.11699999999999999, "score": 1.0}], "error": null, "time_sec": 6.297421084018424}
+{"photo_id": 763589531, "boxes": [{"left": 0.205, "top": 0.248, "width": 0.503, "height": 0.43200000000000005, "score": 1.0}], "error": null, "time_sec": 6.2739562089554965}
+{"photo_id": 763590320, "boxes": [{"left": 0.124, "top": 0.235, "width": 0.716, "height": 0.525, "score": 1.0}], "error": null, "time_sec": 6.366336249979213}
+{"photo_id": 763590770, "boxes": [], "error": null, "time_sec": 4.022076833061874}
+{"photo_id": 763606318, "boxes": [], "error": null, "time_sec": 4.423563124844804}
+{"photo_id": 763620234, "boxes": [{"left": 0.129, "top": 0.22, "width": 0.636, "height": 0.522, "score": 1.0}], "error": null, "time_sec": 3.7137405001558363}
+{"photo_id": 763644000, "boxes": [{"left": 0.41200000000000003, "top": 0.478, "width": 0.18199999999999994, "height": 0.11399999999999999, "score": 1.0}], "error": null, "time_sec": 7.119503791909665}
+{"photo_id": 763664412, "boxes": [{"left": 0.11, "top": 0.115, "width": 0.785, "height": 0.39, "score": 1.0}], "error": null, "time_sec": 7.071264333091676}
+{"photo_id": 763676455, "boxes": [{"left": 0.345, "top": 0.27799999999999997, "width": 0.367, "height": 0.48699999999999993, "score": 1.0}], "error": null, "time_sec": 6.427099833032116}
+{"photo_id": 763693562, "boxes": [], "error": null, "time_sec": 3.481724292039871}
+{"photo_id": 763693580, "boxes": [], "error": null, "time_sec": 1.101952999830246}
+{"photo_id": 763693850, "boxes": [{"left": 0.09699999999999999, "top": 0.09699999999999999, "width": 0.5730000000000001, "height": 0.761, "score": 1.0}], "error": null, "time_sec": 5.713155208854005}
+{"photo_id": 763693874, "boxes": [], "error": null, "time_sec": 1.6877192500978708}
+{"photo_id": 763695449, "boxes": [], "error": null, "time_sec": 5.21883041691035}
+{"photo_id": 763704402, "boxes": [], "error": null, "time_sec": 4.124589916085824}
+{"photo_id": 763733789, "boxes": [{"left": 0.256, "top": 0.283, "width": 0.469, "height": 0.522, "score": 1.0}], "error": null, "time_sec": 10.53254570811987}
+{"photo_id": 763733978, "boxes": [{"left": 0.442, "top": 0.42, "width": 0.17599999999999996, "height": 0.15999999999999998, "score": 1.0}], "error": null, "time_sec": 6.804615500150248}
+{"photo_id": 763747425, "boxes": [], "error": null, "time_sec": 5.106851875083521}
+{"photo_id": 763747580, "boxes": [{"left": 0.067, "top": 0.27299999999999996, "width": 0.933, "height": 0.628, "score": 1.0}], "error": null, "time_sec": 6.485962375067174}
+{"photo_id": 763747725, "boxes": [{"left": 0.073, "top": 0.15, "width": 0.832, "height": 0.645, "score": 1.0}], "error": null, "time_sec": 6.415707541862503}
+{"photo_id": 763753198, "boxes": [], "error": null, "time_sec": 4.382922167191282}
+{"photo_id": 763753618, "boxes": [{"left": 0.115, "top": 0.212, "width": 0.6940000000000001, "height": 0.648, "score": 1.0}], "error": null, "time_sec": 6.437080666888505}
+{"photo_id": 763753821, "boxes": [], "error": null, "time_sec": 7.282082749996334}
+{"photo_id": 763754924, "boxes": [{"left": 0.14200000000000002, "top": 0.379, "width": 0.662, "height": 0.361, "score": 1.0}], "error": null, "time_sec": 6.608224959112704}
+{"photo_id": 763755062, "boxes": [], "error": null, "time_sec": 4.666255083866417}
+{"photo_id": 763755211, "boxes": [{"left": 0.252, "top": 0.28900000000000003, "width": 0.586, "height": 0.41100000000000003, "score": 1.0}], "error": null, "time_sec": 6.477503916947171}
+{"photo_id": 763766608, "boxes": [{"left": 0.209, "top": 0.23, "width": 0.596, "height": 0.5149999999999999, "score": 1.0}], "error": null, "time_sec": 6.408145583001897}
+{"photo_id": 763782398, "boxes": [], "error": null, "time_sec": 4.127587167080492}
+{"photo_id": 763794468, "boxes": [], "error": null, "time_sec": 3.893808583030477}
+{"photo_id": 763798383, "boxes": [], "error": null, "time_sec": 3.771624749992043}
+{"photo_id": 763803577, "boxes": [{"left": 0.345, "top": 0.478, "width": 0.30000000000000004, "height": 0.17700000000000005, "score": 1.0}], "error": null, "time_sec": 6.694521459052339}
+{"photo_id": 763805923, "boxes": [], "error": null, "time_sec": 3.8207833331543952}
+{"photo_id": 763806355, "boxes": [], "error": null, "time_sec": 4.124086583033204}
+{"photo_id": 763807763, "boxes": [], "error": null, "time_sec": 6.879994125105441}
+{"photo_id": 763809006, "boxes": [{"left": 0.01, "top": 0.051000000000000004, "width": 0.968, "height": 0.924, "score": 1.0}], "error": null, "time_sec": 8.470386917004362}
+{"photo_id": 763809966, "boxes": [{"left": 0.134, "top": 0.295, "width": 0.6480000000000001, "height": 0.285, "score": 1.0}], "error": null, "time_sec": 7.506136333104223}
+{"photo_id": 763811689, "boxes": [], "error": null, "time_sec": 4.220144709106535}
+{"photo_id": 763820684, "boxes": [], "error": null, "time_sec": 4.119881625054404}
+{"photo_id": 763846212, "boxes": [], "error": null, "time_sec": 4.440387584036216}
+{"photo_id": 763861663, "boxes": [{"left": 0.165, "top": 0.229, "width": 0.48000000000000004, "height": 0.633, "score": 1.0}], "error": null, "time_sec": 7.294049292104319}
+{"photo_id": 763863403, "boxes": [{"left": 0.255, "top": 0.335, "width": 0.528, "height": 0.293, "score": 1.0}], "error": null, "time_sec": 7.21757745789364}
+{"photo_id": 763868681, "boxes": [], "error": null, "time_sec": 4.596490250201896}
+{"photo_id": 763882220, "boxes": [{"left": 0.027, "top": 0.19699999999999998, "width": 0.94, "height": 0.618, "score": 1.0}], "error": null, "time_sec": 7.869317875010893}
+{"photo_id": 763883730, "boxes": [{"left": 0.256, "top": 0.363, "width": 0.519, "height": 0.41200000000000003, "score": 1.0}], "error": null, "time_sec": 4.049036082811654}
+{"photo_id": 763886533, "boxes": [{"left": 0.08, "top": 0.144, "width": 0.805, "height": 0.721, "score": 1.0}], "error": null, "time_sec": 6.7073622909374535}
+{"photo_id": 763887536, "boxes": [{"left": 0.05, "top": 0.162, "width": 0.8949999999999999, "height": 0.58, "score": 1.0}], "error": null, "time_sec": 7.28822174994275}
+{"photo_id": 763887713, "boxes": [{"left": 0.265, "top": 0.215, "width": 0.44299999999999995, "height": 0.5399999999999999, "score": 1.0}], "error": null, "time_sec": 6.471229583024979}
+{"photo_id": 763892752, "boxes": [{"left": 0.135, "top": 0.28300000000000003, "width": 0.79, "height": 0.573, "score": 1.0}], "error": null, "time_sec": 3.7782089579850435}
+{"photo_id": 763898861, "boxes": [], "error": null, "time_sec": 9.159075082978234}
+{"photo_id": 763907231, "boxes": [{"left": 0.175, "top": 0.027000000000000003, "width": 0.792, "height": 0.898, "score": 1.0}], "error": null, "time_sec": 5.563126042019576}
+{"photo_id": 763914396, "boxes": [{"left": 0.28500000000000003, "top": 0.228, "width": 0.44, "height": 0.472, "score": 1.0}], "error": null, "time_sec": 12.152216541115195}
+{"photo_id": 763915651, "boxes": [{"left": 0.13799999999999998, "top": 0.061000000000000006, "width": 0.656, "height": 0.8410000000000001, "score": 1.0}], "error": null, "time_sec": 6.036314332857728}
+{"photo_id": 763918376, "boxes": [{"left": 0.121, "top": 0.33499999999999996, "width": 0.654, "height": 0.462, "score": 1.0}], "error": null, "time_sec": 6.699201124953106}
+{"photo_id": 763918593, "boxes": [{"left": 0.292, "top": 0.18899999999999997, "width": 0.37200000000000005, "height": 0.749, "score": 1.0}], "error": null, "time_sec": 6.38405391597189}
+{"photo_id": 763922042, "boxes": [{"left": 0.222, "top": 0.202, "width": 0.573, "height": 0.6189999999999999, "score": 1.0}], "error": null, "time_sec": 4.38027629093267}
+{"photo_id": 763926645, "boxes": [{"left": 0.1, "top": 0.158, "width": 0.738, "height": 0.767, "score": 1.0}], "error": null, "time_sec": 3.972668832866475}
+{"photo_id": 763928026, "boxes": [], "error": null, "time_sec": 4.197407874977216}
+{"photo_id": 763949216, "boxes": [], "error": null, "time_sec": 4.219433708814904}
+{"photo_id": 763965643, "boxes": [{"left": 0.315, "top": 0.156, "width": 0.5009999999999999, "height": 0.6719999999999999, "score": 1.0}], "error": null, "time_sec": 6.174168916186318}
+{"photo_id": 763966043, "boxes": [{"left": 0.36, "top": 0.0, "width": 0.44500000000000006, "height": 0.66, "score": 1.0}], "error": null, "time_sec": 7.235458041075617}
+{"photo_id": 763973820, "boxes": [{"left": 0.23199999999999998, "top": 0.18, "width": 0.49599999999999994, "height": 0.5579999999999999, "score": 1.0}], "error": null, "time_sec": 5.023537500062957}
+{"photo_id": 763987224, "boxes": [], "error": null, "time_sec": 4.766512457979843}
+{"photo_id": 763989861, "boxes": [], "error": null, "time_sec": 5.762990374816582}
+{"photo_id": 763995193, "boxes": [{"left": 0.17800000000000002, "top": 0.28800000000000003, "width": 0.647, "height": 0.35200000000000004, "score": 1.0}], "error": null, "time_sec": 6.000020958017558}
+{"photo_id": 764001981, "boxes": [], "error": null, "time_sec": 4.925573250046}
+{"photo_id": 764014271, "boxes": [{"left": 0.213, "top": 0.18499999999999997, "width": 0.4570000000000001, "height": 0.28200000000000003, "score": 1.0}], "error": null, "time_sec": 6.634844249812886}
+{"photo_id": 764019032, "boxes": [], "error": null, "time_sec": 5.949521375121549}
+{"photo_id": 764023567, "boxes": [{"left": 0.315, "top": 0.285, "width": 0.345, "height": 0.44, "score": 1.0}], "error": null, "time_sec": 7.51818229095079}
+{"photo_id": 764028369, "boxes": [{"left": 0.058, "top": 0.19999999999999998, "width": 0.8469999999999999, "height": 0.59, "score": 1.0}], "error": null, "time_sec": 10.095508917002007}
+{"photo_id": 764040055, "boxes": [{"left": 0.152, "top": 0.297, "width": 0.5930000000000001, "height": 0.48, "score": 1.0}], "error": null, "time_sec": 14.167106041917577}
+{"photo_id": 764040117, "boxes": [], "error": null, "time_sec": 9.233221374917775}
+{"photo_id": 764040135, "boxes": [], "error": null, "time_sec": 5.219126041978598}
+{"photo_id": 764040187, "boxes": [], "error": null, "time_sec": 4.602682875003666}
+{"photo_id": 764077773, "boxes": [], "error": null, "time_sec": 6.017510208999738}
+{"photo_id": 764083336, "boxes": [{"left": 0.159, "top": 0.123, "width": 0.6699999999999999, "height": 0.725, "score": 1.0}], "error": null, "time_sec": 7.6537452910561115}
+{"photo_id": 764083567, "boxes": [{"left": 0.128, "top": 0.08700000000000001, "width": 0.63, "height": 0.738, "score": 1.0}], "error": null, "time_sec": 4.136502332985401}
+{"photo_id": 764107207, "boxes": [], "error": null, "time_sec": 3.9658329160884023}
+{"photo_id": 764122420, "boxes": [], "error": null, "time_sec": 5.039243667153642}
+{"photo_id": 764145911, "boxes": [{"left": 0.08, "top": 0.328, "width": 0.8700000000000001, "height": 0.514, "score": 1.0}], "error": null, "time_sec": 8.008783041965216}
+{"photo_id": 764147345, "boxes": [{"left": 0.233, "top": 0.18900000000000003, "width": 0.44899999999999995, "height": 0.5259999999999999, "score": 1.0}], "error": null, "time_sec": 7.2975218328647316}
+{"photo_id": 764168513, "boxes": [], "error": null, "time_sec": 1.6581701659597456}
+{"photo_id": 764172146, "boxes": [{"left": 0.41500000000000004, "top": 0.468, "width": 0.25699999999999995, "height": 0.21200000000000002, "score": 1.0}], "error": null, "time_sec": 6.682424457976595}
+{"photo_id": 764178035, "boxes": [{"left": 0.345, "top": 0.393, "width": 0.29700000000000004, "height": 0.18499999999999994, "score": 1.0}], "error": null, "time_sec": 6.734268625034019}
+{"photo_id": 764182944, "boxes": [{"left": 0.075, "top": 0.33, "width": 0.657, "height": 0.285, "score": 1.0}], "error": null, "time_sec": 7.898288500029594}
+{"photo_id": 764188458, "boxes": [], "error": null, "time_sec": 6.061337833991274}
+{"photo_id": 764192005, "boxes": [], "error": null, "time_sec": 5.133477959083393}
+{"photo_id": 764197064, "boxes": [{"left": 0.35800000000000004, "top": 0.506, "width": 0.17600000000000002, "height": 0.124, "score": 1.0}], "error": null, "time_sec": 7.611242708051577}
+{"photo_id": 764198179, "boxes": [], "error": null, "time_sec": 4.879312000004575}
+{"photo_id": 764199079, "boxes": [{"left": 0.52, "top": 0.412, "width": 0.228, "height": 0.23599999999999996, "score": 1.0}], "error": null, "time_sec": 6.627241374924779}
+{"photo_id": 764200443, "boxes": [{"left": 0.24799999999999997, "top": 0.373, "width": 0.397, "height": 0.295, "score": 1.0}], "error": null, "time_sec": 6.74839291581884}
+{"photo_id": 764215607, "boxes": [], "error": null, "time_sec": 4.774576290976256}
+{"photo_id": 764235364, "boxes": [], "error": null, "time_sec": 4.114940041908994}
+{"photo_id": 764241517, "boxes": [], "error": null, "time_sec": 3.8905983748845756}
+{"photo_id": 764253340, "boxes": [], "error": null, "time_sec": 4.46420079190284}
+{"photo_id": 764266647, "boxes": [{"left": 0.148, "top": 0.169, "width": 0.597, "height": 0.7910000000000001, "score": 1.0}], "error": null, "time_sec": 7.326747207902372}
+{"photo_id": 764266938, "boxes": [{"left": 0.332, "top": 0.36700000000000005, "width": 0.40599999999999997, "height": 0.40099999999999997, "score": 1.0}], "error": null, "time_sec": 8.25751341599971}
+{"photo_id": 764266940, "boxes": [{"left": 0.26, "top": 0.358, "width": 0.398, "height": 0.35, "score": 1.0}], "error": null, "time_sec": 6.926662957994267}
+{"photo_id": 764269065, "boxes": [], "error": null, "time_sec": 4.550582708092406}
+{"photo_id": 764285096, "boxes": [], "error": null, "time_sec": 4.670098958071321}
+{"photo_id": 764286579, "boxes": [], "error": null, "time_sec": 4.181378958048299}
+{"photo_id": 764287677, "boxes": [{"left": 0.455, "top": 0.42, "width": 0.14500000000000002, "height": 0.11000000000000004, "score": 1.0}], "error": null, "time_sec": 6.363163916859776}
+{"photo_id": 764319839, "boxes": [], "error": null, "time_sec": 4.232755874982104}
+{"photo_id": 764326952, "boxes": [], "error": null, "time_sec": 4.029130375012755}
+{"photo_id": 764329094, "boxes": [{"left": 0.40499999999999997, "top": 0.522, "width": 0.22900000000000004, "height": 0.18299999999999994, "score": 1.0}], "error": null, "time_sec": 6.508613167097792}
+{"photo_id": 764335724, "boxes": [], "error": null, "time_sec": 6.036595875164494}
+{"photo_id": 764364568, "boxes": [], "error": null, "time_sec": 4.385503750061616}
+{"photo_id": 764364630, "boxes": [], "error": null, "time_sec": 4.563451334135607}
+{"photo_id": 764364656, "boxes": [], "error": null, "time_sec": 4.197752666892484}
+{"photo_id": 764364698, "boxes": [], "error": null, "time_sec": 4.068530417047441}
+{"photo_id": 764365069, "boxes": [], "error": null, "time_sec": 4.141240834025666}
+{"photo_id": 764365359, "boxes": [], "error": null, "time_sec": 3.907718083122745}
+{"photo_id": 764365388, "boxes": [], "error": null, "time_sec": 4.241940416162834}
+{"photo_id": 764366623, "boxes": [], "error": null, "time_sec": 3.815183792030439}
+{"photo_id": 764369175, "boxes": [], "error": null, "time_sec": 4.146841499954462}
+{"photo_id": 764369202, "boxes": [], "error": null, "time_sec": 4.15219633304514}
+{"photo_id": 764372990, "boxes": [], "error": null, "time_sec": 3.808702165959403}
+{"photo_id": 764373579, "boxes": [], "error": null, "time_sec": 4.23009895789437}
+{"photo_id": 764376341, "boxes": [], "error": null, "time_sec": 3.8861221668776125}
+{"photo_id": 764376548, "boxes": [], "error": null, "time_sec": 5.4976729159243405}
+{"photo_id": 764378091, "boxes": [], "error": null, "time_sec": 4.371673624962568}
+{"photo_id": 764378111, "boxes": [], "error": null, "time_sec": 4.4017356659751385}
+{"photo_id": 764379075, "boxes": [], "error": null, "time_sec": 3.8313547091092914}
+{"photo_id": 764379282, "boxes": [], "error": null, "time_sec": 5.301397958071902}
+{"photo_id": 764379339, "boxes": [], "error": null, "time_sec": 4.336629749974236}
+{"photo_id": 764379975, "boxes": [], "error": null, "time_sec": 4.174175832886249}
+{"photo_id": 764381981, "boxes": [], "error": null, "time_sec": 4.824424125021324}

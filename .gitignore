@@ -4,11 +4,15 @@ __pycache__/
 venv/
 .ipynb_checkpoints/
 .DS_Store
+.env
+.env.*
+!.env.example
 local/
 viz/
 data/images/
 data/images_66/
 data/exam/images/
+hf_dataset/
 
 # данные, которые models/qwen/scripts/link_repo_data.sh подключает для кода Qwen
 models/golden.jsonl
