@@ -1,0 +1,723 @@
+Session through 3/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/3] 760640706.jpg ok boxes=1 6.70s
+[2/3] 760734357.jpg ok boxes=1 6.45s
+[3/3] 760748225.jpg ok boxes=1 3.38s
+{
+  "expected": 400,
+  "present": 3,
+  "ok": 3,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795111941.4969091,
+    "attempted": 3,
+    "load_s": 8.783109999960288,
+    "warmup_s": 8.374015332898125,
+    "finished_at_unix": 1795111976.92122
+  }
+}
+Session through 25/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/22] 760791732.jpg ok boxes=2 8.12s
+[2/22] 760792279.jpg ok boxes=1 6.21s
+[3/22] 760796949.jpg ok boxes=1 6.56s
+[4/22] 760940688.jpg ok boxes=1 7.00s
+[5/22] 760980351.jpg ok boxes=1 6.68s
+[6/22] 761009261.jpg ok boxes=1 6.44s
+[7/22] 761031630.jpg ok boxes=1 6.64s
+[8/22] 761036691.jpg ok boxes=1 6.44s
+[9/22] 761036757.jpg ok boxes=1 6.52s
+[10/22] 761037191.jpg ok boxes=1 7.09s
+[11/22] 761039739.jpg ok boxes=1 6.61s
+[12/22] 761058355.jpg ok boxes=1 6.53s
+[13/22] 761148032.jpg ok boxes=1 6.23s
+[14/22] 761200954.jpg ok boxes=1 8.31s
+[15/22] 761200985.jpg ok boxes=1 7.34s
+[16/22] 761211825.jpg ok boxes=1 6.53s
+[17/22] 761244971.jpg ok boxes=1 6.26s
+[18/22] 761284671.jpg ok boxes=1 6.10s
+[19/22] 761308748.jpg ok boxes=1 6.56s
+[20/22] 761312810.jpg ok boxes=1 7.86s
+[21/22] 761321810.jpg ok boxes=1 8.03s
+[22/22] 761333301.jpg ok boxes=1 7.98s
+{
+  "expected": 400,
+  "present": 25,
+  "ok": 25,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795111978.543398,
+    "attempted": 22,
+    "load_s": 5.107087042182684,
+    "warmup_s": 9.427008332917467,
+    "finished_at_unix": 1795112147.0605829
+  }
+}
+Session through 50/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 761334338.jpg ok boxes=0 2.01s
+[2/25] 761335297.jpg ok boxes=1 6.65s
+[3/25] 761335307.jpg ok boxes=1 6.70s
+[4/25] 761336278.jpg ok boxes=1 6.64s
+[5/25] 761337769.jpg ok boxes=1 8.20s
+[6/25] 761337785.jpg ok boxes=1 6.99s
+[7/25] 761346782.jpg ok boxes=1 7.13s
+[8/25] 761346797.jpg ok boxes=1 7.06s
+[9/25] 761346816.jpg ok boxes=2 9.67s
+[10/25] 761362336.jpg ok boxes=1 8.10s
+[11/25] 761383625.jpg ok boxes=1 7.64s
+[12/25] 761383669.jpg ok boxes=1 11.75s
+[13/25] 761383717.jpg ok boxes=1 7.78s
+[14/25] 761383748.jpg ok boxes=1 4.66s
+[15/25] 761383818.jpg ok boxes=1 8.25s
+[16/25] 761383827.jpg ok boxes=1 6.76s
+[17/25] 761383894.jpg ok boxes=1 6.83s
+[18/25] 761386447.jpg ok boxes=1 8.03s
+[19/25] 761421803.jpg ok boxes=0 7.11s
+[20/25] 761443130.jpg ok boxes=0 6.64s
+[21/25] 761473628.jpg ok boxes=1 7.39s
+[22/25] 761475790.jpg ok boxes=1 8.25s
+[23/25] 761479088.jpg ok boxes=1 7.60s
+[24/25] 761480934.jpg ok boxes=1 7.38s
+[25/25] 761484844.jpg ok boxes=1 8.16s
+{
+  "expected": 400,
+  "present": 50,
+  "ok": 50,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795112149.538687,
+    "attempted": 25,
+    "load_s": 4.830993332900107,
+    "warmup_s": 2.2826017909683287,
+    "finished_at_unix": 1795112342.1688561
+  }
+}
+Session through 75/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 761494688.jpg ok boxes=1 6.95s
+[2/25] 761499903.jpg ok boxes=0 4.46s
+[3/25] 761505714.jpg ok boxes=0 4.09s
+[4/25] 761526308.jpg ok boxes=1 3.70s
+[5/25] 761526412.jpg ok boxes=1 8.50s
+[6/25] 761558480.jpg ok boxes=0 6.02s
+[7/25] 761582085.jpg ok boxes=1 7.84s
+[8/25] 761589120.jpg ok boxes=1 8.07s
+[9/25] 761589438.jpg ok boxes=1 6.72s
+[10/25] 761596666.jpg ok boxes=1 7.24s
+[11/25] 761604454.jpg ok boxes=1 6.54s
+[12/25] 761662522.jpg ok boxes=1 7.72s
+[13/25] 761664025.jpg ok boxes=1 6.72s
+[14/25] 761713072.jpg ok boxes=1 6.66s
+[15/25] 761713711.jpg ok boxes=1 7.18s
+[16/25] 761722213.jpg ok boxes=1 8.02s
+[17/25] 761722331.jpg ok boxes=1 7.50s
+[18/25] 761724006.jpg ok boxes=1 7.72s
+[19/25] 761726737.jpg ok boxes=1 7.52s
+[20/25] 761770613.jpg ok boxes=1 7.61s
+[21/25] 761770742.jpg ok boxes=1 13.98s
+[22/25] 761770863.jpg ok boxes=1 6.50s
+[23/25] 761773075.jpg ok boxes=1 4.27s
+[24/25] 761781912.jpg ok boxes=1 6.89s
+[25/25] 761783794.jpg ok boxes=1 10.65s
+{
+  "expected": 400,
+  "present": 75,
+  "ok": 75,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795112344.4487,
+    "attempted": 25,
+    "load_s": 4.748360834084451,
+    "warmup_s": 7.8849313331302255,
+    "finished_at_unix": 1795112538.225155
+  }
+}
+Session through 100/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 761792971.jpg ok boxes=1 6.64s
+[2/25] 761793314.jpg ok boxes=0 4.07s
+[3/25] 761803130.jpg ok boxes=1 6.93s
+[4/25] 761828886.jpg ok boxes=1 8.80s
+[5/25] 761832401.jpg ok boxes=1 7.81s
+[6/25] 761833169.jpg ok boxes=0 4.37s
+[7/25] 761834077.jpg ok boxes=1 7.89s
+[8/25] 761850623.jpg ok boxes=1 6.36s
+[9/25] 761853118.jpg ok boxes=0 4.28s
+[10/25] 761864040.jpg ok boxes=1 8.02s
+[11/25] 761866417.jpg ok boxes=1 9.98s
+[12/25] 761882503.jpg ok boxes=1 9.69s
+[13/25] 761884777.jpg ok boxes=1 10.45s
+[14/25] 761897547.jpg ok boxes=1 9.92s
+[15/25] 761914588.jpg ok boxes=1 8.43s
+[16/25] 761918617.jpg ok boxes=0 6.03s
+[17/25] 761939599.jpg ok boxes=1 11.77s
+[18/25] 761978996.jpg ok boxes=1 8.87s
+[19/25] 761980754.jpg ok boxes=0 6.99s
+[20/25] 761980784.jpg ok boxes=0 5.73s
+[21/25] 761988032.jpg ok boxes=1 8.83s
+[22/25] 762005642.jpg ok boxes=1 9.21s
+[23/25] 762012832.jpg ok boxes=0 6.16s
+[24/25] 762052670.jpg ok boxes=0 6.08s
+[25/25] 762072266.jpg ok boxes=1 13.23s
+{
+  "expected": 400,
+  "present": 100,
+  "ok": 100,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795112541.040867,
+    "attempted": 25,
+    "load_s": 5.432472542161122,
+    "warmup_s": 7.657343958038837,
+    "finished_at_unix": 1795112753.250657
+  }
+}
+Session through 125/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762077565.jpg ok boxes=1 6.78s
+[2/25] 762082251.jpg ok boxes=1 7.20s
+[3/25] 762098396.jpg ok boxes=1 7.52s
+[4/25] 762098881.jpg ok boxes=1 11.30s
+[5/25] 762102472.jpg ok boxes=1 11.03s
+[6/25] 762102777.jpg ok boxes=1 9.26s
+[7/25] 762105409.jpg ok boxes=1 8.22s
+[8/25] 762110512.jpg ok boxes=1 7.12s
+[9/25] 762125600.jpg ok boxes=1 6.72s
+[10/25] 762138814.jpg ok boxes=1 7.02s
+[11/25] 762151539.jpg ok boxes=1 6.16s
+[12/25] 762181969.jpg ok boxes=0 5.68s
+[13/25] 762197262.jpg ok boxes=1 4.95s
+[14/25] 762224488.jpg ok boxes=1 8.23s
+[15/25] 762238129.jpg ok boxes=1 7.04s
+[16/25] 762249812.jpg ok boxes=0 8.91s
+[17/25] 762258001.jpg ok boxes=0 5.11s
+[18/25] 762258433.jpg ok boxes=1 7.61s
+[19/25] 762264076.jpg ok boxes=1 8.59s
+[20/25] 762312198.jpg ok boxes=0 7.16s
+[21/25] 762322057.jpg ok boxes=1 9.46s
+[22/25] 762322081.jpg ok boxes=1 8.15s
+[23/25] 762339108.jpg ok boxes=1 9.59s
+[24/25] 762339277.jpg ok boxes=1 8.10s
+[25/25] 762373286.jpg ok boxes=1 11.12s
+{
+  "expected": 400,
+  "present": 125,
+  "ok": 125,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795112756.574646,
+    "attempted": 25,
+    "load_s": 6.799163040937856,
+    "warmup_s": 9.907925208099186,
+    "finished_at_unix": 1795112974.295279
+  }
+}
+Session through 150/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762375772.jpg ok boxes=0 4.05s
+[2/25] 762392674.jpg ok boxes=1 6.67s
+[3/25] 762411961.jpg ok boxes=0 5.67s
+[4/25] 762417526.jpg ok boxes=0 4.29s
+[5/25] 762418100.jpg ok boxes=1 6.51s
+[6/25] 762478784.jpg ok boxes=0 4.76s
+[7/25] 762481424.jpg ok boxes=1 7.02s
+[8/25] 762482601.jpg ok boxes=0 4.32s
+[9/25] 762498885.jpg ok boxes=1 7.09s
+[10/25] 762517549.jpg ok boxes=1 6.89s
+[11/25] 762517553.jpg ok boxes=1 7.19s
+[12/25] 762517963.jpg ok boxes=1 7.36s
+[13/25] 762525008.jpg ok boxes=0 4.95s
+[14/25] 762538109.jpg ok boxes=1 7.51s
+[15/25] 762555902.jpg ok boxes=1 6.96s
+[16/25] 762567381.jpg ok boxes=1 7.68s
+[17/25] 762598738.jpg ok boxes=1 6.58s
+[18/25] 762622379.jpg ok boxes=1 7.27s
+[19/25] 762631844.jpg ok boxes=1 6.65s
+[20/25] 762645146.jpg ok boxes=0 5.21s
+[21/25] 762647369.jpg ok boxes=1 6.96s
+[22/25] 762648669.jpg ok boxes=1 7.91s
+[23/25] 762655060.jpg ok boxes=1 6.80s
+[24/25] 762657076.jpg ok boxes=1 6.66s
+[25/25] 762657402.jpg ok boxes=0 5.16s
+{
+  "expected": 400,
+  "present": 150,
+  "ok": 150,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795112978.4008179,
+    "attempted": 25,
+    "load_s": 5.280502332840115,
+    "warmup_s": 5.215702834073454,
+    "finished_at_unix": 1795113149.3392289
+  }
+}
+Session through 175/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762666364.jpg ok boxes=1 6.67s
+[2/25] 762672418.jpg ok boxes=1 6.49s
+[3/25] 762679766.jpg ok boxes=1 6.44s
+[4/25] 762682358.jpg ok boxes=1 6.64s
+[5/25] 762685653.jpg ok boxes=1 6.68s
+[6/25] 762688864.jpg ok boxes=1 6.45s
+[7/25] 762688897.jpg ok boxes=1 6.99s
+[8/25] 762708540.jpg ok boxes=1 6.86s
+[9/25] 762719515.jpg ok boxes=1 6.47s
+[10/25] 762728314.jpg ok boxes=2 8.52s
+[11/25] 762730475.jpg ok boxes=1 8.11s
+[12/25] 762745202.jpg ok boxes=1 7.52s
+[13/25] 762745752.jpg ok boxes=0 5.32s
+[14/25] 762749262.jpg ok boxes=1 7.21s
+[15/25] 762749691.jpg ok boxes=0 5.65s
+[16/25] 762750567.jpg ok boxes=1 6.46s
+[17/25] 762752426.jpg ok boxes=0 6.19s
+[18/25] 762755243.jpg ok boxes=1 9.63s
+[19/25] 762789516.jpg ok boxes=0 6.70s
+[20/25] 762790405.jpg ok boxes=1 8.21s
+[21/25] 762794151.jpg ok boxes=0 5.97s
+[22/25] 762800660.jpg ok boxes=1 8.17s
+[23/25] 762803177.jpg ok boxes=1 7.31s
+[24/25] 762803227.jpg ok boxes=1 8.49s
+[25/25] 762803332.jpg ok boxes=0 5.54s
+{
+  "expected": 400,
+  "present": 175,
+  "ok": 175,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795113151.4085739,
+    "attempted": 25,
+    "load_s": 5.009837542194873,
+    "warmup_s": 7.779611749807373,
+    "finished_at_unix": 1795113341.036258
+  }
+}
+Session through 200/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762803575.jpg ok boxes=1 6.25s
+[2/25] 762803716.jpg ok boxes=1 6.25s
+[3/25] 762806666.jpg ok boxes=1 6.78s
+[4/25] 762812854.jpg ok boxes=0 4.58s
+[5/25] 762820781.jpg ok boxes=1 6.23s
+[6/25] 762826707.jpg ok boxes=0 4.20s
+[7/25] 762832265.jpg ok boxes=1 8.02s
+[8/25] 762835197.jpg ok boxes=0 4.30s
+[9/25] 762871702.jpg ok boxes=1 8.38s
+[10/25] 762881643.jpg ok boxes=0 4.37s
+[11/25] 762928498.jpg ok boxes=0 4.27s
+[12/25] 762931036.jpg ok boxes=0 4.69s
+[13/25] 762952041.jpg ok boxes=1 7.89s
+[14/25] 762953035.jpg ok boxes=0 5.66s
+[15/25] 762957220.jpg ok boxes=1 10.47s
+[16/25] 762968113.jpg ok boxes=0 5.33s
+[17/25] 762972830.jpg ok boxes=0 4.34s
+[18/25] 763006316.jpg ok boxes=0 4.33s
+[19/25] 763006734.jpg ok boxes=0 3.92s
+[20/25] 763006809.jpg ok boxes=0 4.37s
+[21/25] 763012984.jpg ok boxes=1 6.26s
+[22/25] 763017031.jpg ok boxes=1 7.61s
+[23/25] 763017139.jpg ok boxes=1 6.98s
+[24/25] 763017713.jpg ok boxes=0 4.04s
+[25/25] 763022684.jpg ok boxes=0 5.36s
+{
+  "expected": 400,
+  "present": 200,
+  "ok": 200,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795113343.298041,
+    "attempted": 25,
+    "load_s": 4.668138125212863,
+    "warmup_s": 7.784848499810323,
+    "finished_at_unix": 1795113502.7973042
+  }
+}
+Session through 225/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763026659.jpg ok boxes=1 6.70s
+[2/25] 763029167.jpg ok boxes=1 6.69s
+[3/25] 763029596.jpg ok boxes=1 6.56s
+[4/25] 763034625.jpg ok boxes=0 4.80s
+[5/25] 763043478.jpg ok boxes=1 7.08s
+[6/25] 763050607.jpg ok boxes=1 7.39s
+[7/25] 763057645.jpg ok boxes=1 7.36s
+[8/25] 763066715.jpg ok boxes=1 8.24s
+[9/25] 763068051.jpg ok boxes=0 4.36s
+[10/25] 763070182.jpg ok boxes=0 4.46s
+[11/25] 763070268.jpg ok boxes=1 8.64s
+[12/25] 763070275.jpg ok boxes=1 7.60s
+[13/25] 763103572.jpg ok boxes=1 4.11s
+[14/25] 763114695.jpg ok boxes=1 3.70s
+[15/25] 763116769.jpg ok boxes=1 9.68s
+[16/25] 763123380.jpg ok boxes=1 6.64s
+[17/25] 763130445.jpg ok boxes=1 8.15s
+[18/25] 763147045.jpg ok boxes=0 5.06s
+[19/25] 763159094.jpg ok boxes=0 5.85s
+[20/25] 763174623.jpg ok boxes=0 7.96s
+[21/25] 763187230.jpg ok boxes=1 8.53s
+[22/25] 763231284.jpg ok boxes=0 6.25s
+[23/25] 763233834.jpg ok boxes=0 5.34s
+[24/25] 763234057.jpg ok boxes=1 7.25s
+[25/25] 763234115.jpg ok boxes=1 12.10s
+{
+  "expected": 400,
+  "present": 225,
+  "ok": 225,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795113505.242856,
+    "attempted": 25,
+    "load_s": 4.825064665870741,
+    "warmup_s": 7.51044466602616,
+    "finished_at_unix": 1795113690.42605
+  }
+}
+Session through 250/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763237909.jpg ok boxes=1 6.38s
+[2/25] 763266951.jpg ok boxes=1 6.26s
+[3/25] 763266970.jpg ok boxes=1 6.71s
+[4/25] 763267051.jpg ok boxes=0 3.95s
+[5/25] 763267101.jpg ok boxes=1 6.21s
+[6/25] 763267282.jpg ok boxes=1 6.01s
+[7/25] 763270479.jpg ok boxes=0 5.91s
+[8/25] 763283647.jpg ok boxes=0 5.01s
+[9/25] 763289424.jpg ok boxes=0 5.08s
+[10/25] 763294595.jpg ok boxes=1 6.92s
+[11/25] 763307895.jpg ok boxes=1 6.41s
+[12/25] 763323182.jpg ok boxes=1 8.05s
+[13/25] 763338730.jpg ok boxes=1 6.64s
+[14/25] 763338918.jpg ok boxes=1 5.08s
+[15/25] 763355735.jpg ok boxes=1 7.89s
+[16/25] 763355810.jpg ok boxes=1 7.52s
+[17/25] 763357290.jpg ok boxes=0 4.55s
+[18/25] 763357868.jpg ok boxes=0 4.30s
+[19/25] 763358130.jpg ok boxes=0 1.94s
+[20/25] 763358332.jpg ok boxes=0 2.64s
+[21/25] 763359115.jpg ok boxes=0 3.87s
+[22/25] 763359730.jpg ok boxes=0 5.21s
+[23/25] 763364602.jpg ok boxes=1 6.75s
+[24/25] 763387343.jpg ok boxes=0 6.45s
+[25/25] 763399516.jpg ok boxes=1 6.67s
+{
+  "expected": 400,
+  "present": 250,
+  "ok": 250,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795113693.600383,
+    "attempted": 25,
+    "load_s": 4.755257792072371,
+    "warmup_s": 7.265447665937245,
+    "finished_at_unix": 1795113850.502687
+  }
+}
+Session through 275/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763402375.jpg ok boxes=1 6.20s
+[2/25] 763402695.jpg ok boxes=0 4.12s
+[3/25] 763405204.jpg ok boxes=0 4.45s
+[4/25] 763418261.jpg ok boxes=0 3.83s
+[5/25] 763418285.jpg ok boxes=1 6.14s
+[6/25] 763424080.jpg ok boxes=1 6.47s
+[7/25] 763438480.jpg ok boxes=0 6.88s
+[8/25] 763441884.jpg ok boxes=0 4.32s
+[9/25] 763444693.jpg ok boxes=1 7.93s
+[10/25] 763467683.jpg ok boxes=0 5.52s
+[11/25] 763471332.jpg ok boxes=1 10.40s
+[12/25] 763480025.jpg ok boxes=1 6.50s
+[13/25] 763480400.jpg ok boxes=0 5.04s
+[14/25] 763485227.jpg ok boxes=0 4.95s
+[15/25] 763492535.jpg ok boxes=1 8.53s
+[16/25] 763493232.jpg ok boxes=1 7.43s
+[17/25] 763501152.jpg ok boxes=1 7.82s
+[18/25] 763509185.jpg ok boxes=1 9.43s
+[19/25] 763514959.jpg ok boxes=0 4.76s
+[20/25] 763522046.jpg ok boxes=0 8.35s
+[21/25] 763530754.jpg ok boxes=2 8.55s
+[22/25] 763533454.jpg ok boxes=0 2.13s
+[23/25] 763575894.jpg ok boxes=1 9.44s
+[24/25] 763579911.jpg ok boxes=0 10.52s
+[25/25] 763586790.jpg ok boxes=1 6.58s
+{
+  "expected": 400,
+  "present": 275,
+  "ok": 275,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795113853.188509,
+    "attempted": 25,
+    "load_s": 4.458208250114694,
+    "warmup_s": 7.664502582978457,
+    "finished_at_unix": 1795114033.8352761
+  }
+}
+Session through 300/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763589531.jpg ok boxes=1 6.44s
+[2/25] 763590320.jpg ok boxes=1 6.51s
+[3/25] 763590770.jpg ok boxes=0 4.10s
+[4/25] 763606318.jpg ok boxes=0 4.54s
+[5/25] 763620234.jpg ok boxes=1 3.76s
+[6/25] 763644000.jpg ok boxes=1 7.50s
+[7/25] 763664412.jpg ok boxes=1 7.50s
+[8/25] 763676455.jpg ok boxes=1 7.37s
+[9/25] 763693562.jpg ok boxes=0 1.96s
+[10/25] 763693580.jpg ok boxes=0 1.08s
+[11/25] 763693850.jpg ok boxes=1 4.32s
+[12/25] 763693874.jpg ok boxes=0 1.35s
+[13/25] 763695449.jpg ok boxes=0 4.37s
+[14/25] 763704402.jpg ok boxes=0 4.22s
+[15/25] 763733789.jpg ok boxes=1 10.17s
+[16/25] 763733978.jpg ok boxes=1 6.55s
+[17/25] 763747425.jpg ok boxes=0 4.63s
+[18/25] 763747580.jpg ok boxes=1 6.97s
+[19/25] 763747725.jpg ok boxes=0 4.40s
+[20/25] 763753198.jpg ok boxes=0 4.62s
+[21/25] 763753618.jpg ok boxes=1 6.68s
+[22/25] 763753821.jpg ok boxes=0 5.96s
+[23/25] 763754924.jpg ok boxes=1 6.45s
+[24/25] 763755062.jpg ok boxes=0 4.77s
+[25/25] 763755211.jpg ok boxes=1 6.54s
+{
+  "expected": 400,
+  "present": 300,
+  "ok": 300,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114036.2002912,
+    "attempted": 25,
+    "load_s": 4.651241333922371,
+    "warmup_s": 7.438100874889642,
+    "finished_at_unix": 1795114183.220343
+  }
+}
+Session through 325/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763766608.jpg ok boxes=1 6.42s
+[2/25] 763782398.jpg ok boxes=0 4.12s
+[3/25] 763794468.jpg ok boxes=0 4.05s
+[4/25] 763798383.jpg ok boxes=0 3.90s
+[5/25] 763803577.jpg ok boxes=1 6.65s
+[6/25] 763805923.jpg ok boxes=0 3.94s
+[7/25] 763806355.jpg ok boxes=0 4.27s
+[8/25] 763807763.jpg ok boxes=0 6.50s
+[9/25] 763809006.jpg ok boxes=1 7.46s
+[10/25] 763809966.jpg ok boxes=1 6.46s
+[11/25] 763811689.jpg ok boxes=0 4.58s
+[12/25] 763820684.jpg ok boxes=0 5.18s
+[13/25] 763846212.jpg ok boxes=0 5.56s
+[14/25] 763861663.jpg ok boxes=0 4.37s
+[15/25] 763863403.jpg ok boxes=1 8.27s
+[16/25] 763868681.jpg ok boxes=0 5.31s
+[17/25] 763882220.jpg ok boxes=1 8.14s
+[18/25] 763883730.jpg ok boxes=1 4.37s
+[19/25] 763886533.jpg ok boxes=1 7.81s
+[20/25] 763887536.jpg ok boxes=1 7.77s
+[21/25] 763887713.jpg ok boxes=0 4.77s
+[22/25] 763892752.jpg ok boxes=1 3.64s
+[23/25] 763898861.jpg ok boxes=0 4.71s
+[24/25] 763907231.jpg ok boxes=1 5.37s
+[25/25] 763914396.jpg ok boxes=1 7.02s
+{
+  "expected": 400,
+  "present": 325,
+  "ok": 325,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114185.607759,
+    "attempted": 25,
+    "load_s": 3.6115176249295473,
+    "warmup_s": 7.148554583080113,
+    "finished_at_unix": 1795114339.206657
+  }
+}
+Session through 350/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763915651.jpg ok boxes=1 6.26s
+[2/25] 763918376.jpg ok boxes=1 6.91s
+[3/25] 763918593.jpg ok boxes=1 6.57s
+[4/25] 763922042.jpg ok boxes=1 4.50s
+[5/25] 763926645.jpg ok boxes=1 4.10s
+[6/25] 763928026.jpg ok boxes=0 4.32s
+[7/25] 763949216.jpg ok boxes=0 4.34s
+[8/25] 763965643.jpg ok boxes=1 6.38s
+[9/25] 763966043.jpg ok boxes=1 8.25s
+[10/25] 763973820.jpg ok boxes=1 4.85s
+[11/25] 763987224.jpg ok boxes=0 4.03s
+[12/25] 763989861.jpg ok boxes=0 6.01s
+[13/25] 763995193.jpg ok boxes=1 5.59s
+[14/25] 764001981.jpg ok boxes=0 5.51s
+[15/25] 764014271.jpg ok boxes=1 6.38s
+[16/25] 764019032.jpg ok boxes=0 5.92s
+[17/25] 764023567.jpg ok boxes=1 8.04s
+[18/25] 764028369.jpg ok boxes=1 8.67s
+[19/25] 764040055.jpg ok boxes=0 7.66s
+[20/25] 764040117.jpg ok boxes=0 8.94s
+[21/25] 764040135.jpg ok boxes=0 5.77s
+[22/25] 764040187.jpg ok boxes=0 5.11s
+[23/25] 764077773.jpg ok boxes=0 5.80s
+[24/25] 764083336.jpg ok boxes=1 7.09s
+[25/25] 764083567.jpg ok boxes=1 4.53s
+{
+  "expected": 400,
+  "present": 350,
+  "ok": 350,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114341.6739998,
+    "attempted": 25,
+    "load_s": 4.65131716709584,
+    "warmup_s": 6.815958542050794,
+    "finished_at_unix": 1795114506.864444
+  }
+}
+Session through 375/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 764107207.jpg ok boxes=0 4.00s
+[2/25] 764122420.jpg ok boxes=0 4.25s
+[3/25] 764145911.jpg ok boxes=1 7.83s
+[4/25] 764147345.jpg ok boxes=1 7.03s
+[5/25] 764168513.jpg ok boxes=0 1.78s
+[6/25] 764172146.jpg ok boxes=1 6.78s
+[7/25] 764178035.jpg ok boxes=1 7.60s
+[8/25] 764182944.jpg ok boxes=1 7.14s
+[9/25] 764188458.jpg ok boxes=0 4.50s
+[10/25] 764192005.jpg ok boxes=0 4.38s
+[11/25] 764197064.jpg ok boxes=1 7.24s
+[12/25] 764198179.jpg ok boxes=0 4.73s
+[13/25] 764199079.jpg ok boxes=1 7.06s
+[14/25] 764200443.jpg ok boxes=1 7.32s
+[15/25] 764215607.jpg ok boxes=0 4.78s
+[16/25] 764235364.jpg ok boxes=0 4.13s
+[17/25] 764241517.jpg ok boxes=0 4.65s
+[18/25] 764253340.jpg ok boxes=0 5.30s
+[19/25] 764266647.jpg ok boxes=1 6.55s
+[20/25] 764266938.jpg ok boxes=1 6.47s
+[21/25] 764266940.jpg ok boxes=1 6.24s
+[22/25] 764269065.jpg ok boxes=0 4.18s
+[23/25] 764285096.jpg ok boxes=0 4.88s
+[24/25] 764286579.jpg ok boxes=0 4.33s
+[25/25] 764287677.jpg ok boxes=1 6.56s
+{
+  "expected": 400,
+  "present": 375,
+  "ok": 375,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114510.01793,
+    "attempted": 25,
+    "load_s": 4.626904583070427,
+    "warmup_s": 4.418922874843702,
+    "finished_at_unix": 1795114660.99895
+  }
+}
+Session through 400/400; attempt 1/3
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 764319839.jpg ok boxes=0 4.48s
+[2/25] 764326952.jpg ok boxes=0 4.10s
+[3/25] 764329094.jpg ok boxes=1 6.67s
+[4/25] 764335724.jpg ok boxes=0 6.39s
+[5/25] 764364568.jpg ok boxes=0 4.29s
+[6/25] 764364630.jpg ok boxes=0 4.25s
+[7/25] 764364656.jpg ok boxes=0 4.25s
+[8/25] 764364698.jpg ok boxes=0 4.11s
+[9/25] 764365069.jpg ok boxes=0 4.28s
+[10/25] 764365359.jpg ok boxes=0 4.03s
+[11/25] 764365388.jpg ok boxes=0 4.41s
+[12/25] 764366623.jpg ok boxes=0 4.01s
+[13/25] 764369175.jpg ok boxes=0 4.33s
+[14/25] 764369202.jpg ok boxes=0 4.86s
+[15/25] 764372990.jpg ok boxes=0 4.05s
+[16/25] 764373579.jpg ok boxes=0 4.53s
+[17/25] 764376341.jpg ok boxes=0 4.05s
+[18/25] 764376548.jpg ok boxes=0 4.82s
+[19/25] 764378091.jpg ok boxes=0 4.04s
+[20/25] 764378111.jpg ok boxes=0 4.74s
+[21/25] 764379075.jpg ok boxes=0 4.11s
+[22/25] 764379282.jpg ok boxes=0 4.38s
+[23/25] 764379339.jpg ok boxes=0 4.23s
+[24/25] 764379975.jpg ok boxes=0 4.21s
+[25/25] 764381981.jpg ok boxes=0 4.32s
+{
+  "expected": 400,
+  "present": 400,
+  "ok": 400,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": true,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114663.1677802,
+    "attempted": 25,
+    "load_s": 4.487960916943848,
+    "warmup_s": 4.86082366714254,
+    "finished_at_unix": 1795114786.65183
+  }
+}

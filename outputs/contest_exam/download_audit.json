@@ -1,0 +1,12 @@
+{
+  "downloaded": 400,
+  "total_bytes": 322540120,
+  "exif_orientations": {
+    "1": 393,
+    "6": 6,
+    "3": 1
+  },
+  "unique_file_hashes": 400,
+  "dataset_sha256": "3c06a1728cd3d7b163486153f3978d987c3fa90fa35b97b68a6ae848de03684b",
+  "template_sha256": "61379131b3ea049d61723be89ce3bfd11e9f93c9e691e1ec6d54cfef52a5988f"
+}

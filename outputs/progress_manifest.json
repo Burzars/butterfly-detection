@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "root": "/Users/mikhail_isaev/Documents/Разметка_проект/dataset_handoff_400/final_dataset_400",
+  "images": [
+    {
+      "image_id": 79,
+      "photo_id": 761828886,
+      "file_name": "761828886.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "4d16aba500b89288d0dc6dd1c1eaf8f4750898173100b7be615343dc92131ad2",
+      "group": "moths"
+    },
+    {
+      "image_id": 80,
+      "photo_id": 761832401,
+      "file_name": "761832401.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "d170fc88a55b9984e2ce40fc9e5363226503b6dcffa49832c3d245f894849764",
+      "group": "moths"
+    },
+    {
+      "image_id": 81,
+      "photo_id": 761833169,
+      "file_name": "761833169.jpg",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "efc450b599f13e1a8767e4d1c10551279dab6b82de23e5d64a9a6ca074704fa8",
+      "group": "bees_wasps_ants"
+    },
+    {
+      "image_id": 82,
+      "photo_id": 761834077,
+      "file_name": "761834077.jpg",
+      "width": 741,
+      "height": 1297,
+      "sha256": "fae89c03c6dfa89d962a98636edc34eee97134bc2b7cbe88ebb4b5f51f31537d",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 83,
+      "photo_id": 761850623,
+      "file_name": "761850623.jpg",
+      "width": 1025,
+      "height": 1358,
+      "sha256": "132305b345a2ea2234a8cf29c18b73d2cb003ee8abdc20a9724e01b9fd09a178",
+      "group": "moths"
+    },
+    {
+      "image_id": 84,
+      "photo_id": 761853118,
+      "file_name": "761853118.jpg",
+      "width": 1542,
+      "height": 2048,
+      "sha256": "31e8ccc25e4c9514495c980504d82b4549a955fcf0b9e80dff3dae5a067892fb",
+      "group": "caterpillars"
+    },
+    {
+      "image_id": 85,
+      "photo_id": 761864040,
+      "file_name": "761864040.jpg",
+      "width": 945,
+      "height": 2048,
+      "sha256": "905ac8f95c7a6ba1c94f52375e6b11ab6ecae0c605f83d6789ee0e1185bdf3a4",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 86,
+      "photo_id": 761866417,
+      "file_name": "761866417.jpg",
+      "width": 2048,
+      "height": 1529,
+      "sha256": "2bb7ffda29b1645f51caac94570b613a44664c1f4edb58b9aa429e00eb06ba8b",
+      "group": "moths"
+    },
+    {
+      "image_id": 87,
+      "photo_id": 761882503,
+      "file_name": "761882503.jpg",
+      "width": 1459,
+      "height": 1464,
+      "sha256": "ca0a1523171f142364bc94f6ffc569629c874288349504bf3b8d333e295a7e1a",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 88,
+      "photo_id": 761884777,
+      "file_name": "761884777.jpg",
+      "width": 2048,
+      "height": 1839,
+      "sha256": "8c8e9c2aaf33fc028546cbfad145c6b915ae9a8072e1062a17e673058ae9b4f9",
+      "group": "moths"
+    },
+    {
+      "image_id": 89,
+      "photo_id": 761897547,
+      "file_name": "761897547.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "9b3b760ecb54dba831c302dc57790de43471de382699adfcb7854f567cc561f4",
+      "group": "moths"
+    },
+    {
+      "image_id": 90,
+      "photo_id": 761914588,
+      "file_name": "761914588.jpg",
+      "width": 2048,
+      "height": 1544,
+      "sha256": "c099602dd06e8108a429e7287f5c976e1453463600a12915ac9aebbe7f737a11",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 91,
+      "photo_id": 761918617,
+      "file_name": "761918617.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "f700e3e70da458d20063d5329fdf4c927320cbea57501f97e23b968b2674fe1f",
+      "group": "caterpillars"
+    },
+    {
+      "image_id": 92,
+      "photo_id": 761939599,
+      "file_name": "761939599.jpg",
+      "width": 1152,
+      "height": 2048,
+      "sha256": "8b8d3d93134e884b0d0a8a69467f8abef5f7a5732f132f8dd6e585785460edc0",
+      "group": "moths"
+    },
+    {
+      "image_id": 93,
+      "photo_id": 761978996,
+      "file_name": "761978996.jpg",
+      "width": 1284,
+      "height": 1712,
+      "sha256": "63c47f35008ac0d2df17727fcbc5c55eda096177fd441fac98b078d58034c15e",
+      "group": "moths"
+    },
+    {
+      "image_id": 94,
+      "photo_id": 761980754,
+      "file_name": "761980754.jpg",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "d03dc6a03dc325e0ecb342b6a367c6d736a7ba0033613dcaf0a0660830d75913",
+      "group": "bees_wasps_ants"
+    },
+    {
+      "image_id": 95,
+      "photo_id": 761980784,
+      "file_name": "761980784.jpg",
+      "width": 2048,
+      "height": 2048,
+      "sha256": "c20aaf720f0bcbc4ee3ffe4c1cd6687c6f1af61ddbdb90daa2f90213978b43dd",
+      "group": "bees_wasps_ants"
+    },
+    {
+      "image_id": 96,
+      "photo_id": 761988032,
+      "file_name": "761988032.jpg",
+      "width": 2037,
+      "height": 2048,
+      "sha256": "335ba3555677b10a8deff628c545154e04864997b1548c2b7a262e57a34a5a39",
+      "group": "moths"
+    },
+    {
+      "image_id": 97,
+      "photo_id": 762005642,
+      "file_name": "762005642.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "ebaa4a0c14e49c0f28a83b9ebc40836c1e46a25976e93620c8a92ca087cdc31a",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 98,
+      "photo_id": 762012832,
+      "file_name": "762012832.jpg",
+      "width": 2048,
+      "height": 1542,
+      "sha256": "31fa63694b70d5eb127b4735888a10be3478ab84b1516c5966236d4ee72d6cd6",
+      "group": "bees_wasps_ants"
+    },
+    {
+      "image_id": 99,
+      "photo_id": 762052670,
+      "file_name": "762052670.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "076aa23bfd85c5c14f2cacaab34ac5551ec4c0e39fd8241168a8877c5472cd43",
+      "group": "caterpillars"
+    },
+    {
+      "image_id": 100,
+      "photo_id": 762072266,
+      "file_name": "762072266.jpg",
+      "width": 2048,
+      "height": 1639,
+      "sha256": "de56f0836aa994e3fe8e27acfedd11c444f3a8ad61ae143a4fca16558d2e362f",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 101,
+      "photo_id": 762077565,
+      "file_name": "762077565.jpg",
+      "width": 2048,
+      "height": 1152,
+      "sha256": "5341d36a8dda6a43c41027b88e8a0b0efbcde8779e35b32b7d2b50ab3b7f7fe6",
+      "group": "moths"
+    },
+    {
+      "image_id": 102,
+      "photo_id": 762082251,
+      "file_name": "762082251.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "93eb42924ad7ebe36c97015be0b8b6de5a9a81607d7caef29cc39bf02ee16a11",
+      "group": "bees_wasps_ants"
+    }
+  ],
+  "coordinate_frame": "exif-transposed original image pixels; xyxy; continuous edges",
+  "duplicate_groups": []
+}

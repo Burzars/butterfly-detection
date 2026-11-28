@@ -1,0 +1,10 @@
+{
+  "images": 400,
+  "predicted_boxes": 261,
+  "within_image_pairs": 4,
+  "maximum_pair_iou": 0.12769418053650533,
+  "pairs_above_nms_threshold": 0,
+  "nms_iou": 0.95,
+  "removed_boxes": 0,
+  "conclusion": "No predicted pair exceeds 0.95 IoU; NMS cannot change these responses."
+}

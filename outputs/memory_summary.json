@@ -1,0 +1,6 @@
+{
+  "live_tensor_max_GB": 4.267540992,
+  "driver_max_before_restart_GB": 17.275600896,
+  "driver_max_after_restart_GB": 14.547910656,
+  "note": "Maxima of per-image post-generation snapshots; not hardware peak memory."
+}

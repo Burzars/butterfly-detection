@@ -1,0 +1,8 @@
+{
+  "saved_successes": 72,
+  "reason": "MPS driver allocator cache reached 17.3 GB on 18 GiB RAM; continue in fresh processes of <=25 new photos",
+  "inference_code_unchanged": true,
+  "all_model_prompt_preprocessing_postprocessing_settings_unchanged": true,
+  "early_timings_preserved": true,
+  "interrupted_session_load_and_warmup_s": "Not finalized by the original session logger; no estimate substituted. Per-photo timings are retained."
+}

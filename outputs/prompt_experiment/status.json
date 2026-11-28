@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "successful_photos": 400,
+  "wall_s": 2856.1571917533875,
+  "baseline_unchanged": true,
+  "gold_unchanged": true,
+  "selected_qwen": "qwen_explicit_negatives"
+}

@@ -1,0 +1,11 @@
+{
+  "selection_scope": "Qwen variants only; NOT a winner among the three mandatory models",
+  "configuration": "qwen_raw",
+  "selection_metric": "maximum micro F1@IoU0.5 on all 400 photos",
+  "f1_50": 0.9508840864440079,
+  "reason": "Both Qwen variants have equal quality; NMS removed zero boxes, so the raw variant needs no extra filtering stage.",
+  "model_revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "public_prediction_sha256": "9edc97ed750eefcc2c80daa6919eedd047473074353e1a08cc069fd12810f69e",
+  "gold_sha256": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "overall_model_selection_complete": false
+}

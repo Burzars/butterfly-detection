@@ -1,0 +1,6 @@
+{
+  "physical_memory_GB": 19.327352832,
+  "available_memory_GB_at_check": 1.92086016,
+  "memory_percent_at_check": 90.1,
+  "note": "Swap counters are unavailable in sandbox; MPS driver memory includes cache."
+}

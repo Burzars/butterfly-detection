@@ -1,0 +1,16 @@
+{
+  "expected": 400,
+  "present": 400,
+  "ok": 400,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": true,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114663.1677802,
+    "attempted": 25,
+    "load_s": 4.487960916943848,
+    "warmup_s": 4.86082366714254,
+    "finished_at_unix": 1795114786.65183
+  }
+}

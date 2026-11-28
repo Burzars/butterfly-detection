@@ -1,0 +1,50 @@
+{
+  "python": "3.13.3",
+  "platform": "macOS-14.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "Pillow": "11.3.0",
+  "numpy": "2.3.1",
+  "accelerate": "1.11.0",
+  "qwen3_module_available": true,
+  "mps_built": true,
+  "mps_available": true,
+  "mps_smoke": true
+}
+Session through 400/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume
+{
+  "expected": 400,
+  "present": 400,
+  "ok": 400,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": true,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795114919.3145611,
+    "attempted": 0,
+    "load_s": 0.0,
+    "warmup_s": 0.0,
+    "finished_at_unix": 1795114919.321431
+  }
+}
+
+$ butterfly postprocess --manifest data/manifest.json --source outputs/qwen_raw --run outputs/qwen_nms095 --nms-iou 0.95
+{
+  "reused": "outputs/qwen_nms095"
+}
+
+$ butterfly visualize --manifest data/manifest.json --predictions outputs/qwen_nms095/predictions.jsonl --out outputs/gallery --gold /Users/mikhail_isaev/Documents/Разметка_проект/golden.jsonl
+{
+  "gallery": "outputs/gallery/index.html",
+  "images": 24
+}
+
+$ butterfly compare --manifest data/manifest.json --gold /Users/mikhail_isaev/Documents/Разметка_проект/golden.jsonl --run qwen_raw=outputs/qwen_raw --run qwen_nms095=outputs/qwen_nms095 --out outputs/comparison --run qwen_explicit_negatives=outputs/qwen_explicit_negatives --partial
+{
+  "complete_three_models": false,
+  "leaderboard": "outputs/comparison/leaderboard.md"
+}

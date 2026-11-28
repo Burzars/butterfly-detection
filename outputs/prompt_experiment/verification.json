@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "photos": 400,
+  "successful_unique_journal_records": 400,
+  "technical_errors": 0,
+  "public_rows": 400,
+  "predicted_boxes": 254,
+  "public_sha256": "e43dad7cd49857b8d1032b278c415f7e2ea87db8fa349d518892cfefa6551fcf",
+  "baseline_unchanged": true,
+  "gold_sha256_final": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "driver_matches_frozen_source": true,
+  "settings_change_only": [
+    "prompt",
+    "prompt_name",
+    "signature"
+  ],
+  "selected_qwen": "qwen_explicit_negatives",
+  "selected_weight_commit": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "exact_prompt_replay_verified": true,
+  "public_roundtrip_metrics_match": true,
+  "tests_passed": 53,
+  "exam_run_performed": false,
+  "three_model_comparison_complete": false,
+  "actual_device": "mps",
+  "actual_dtype": "float16"
+}

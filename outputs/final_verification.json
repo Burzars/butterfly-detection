@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "public_files": {
+    "qwen_raw": {
+      "rows": 400,
+      "boxes": 261,
+      "sha256": "9edc97ed750eefcc2c80daa6919eedd047473074353e1a08cc069fd12810f69e",
+      "roundtrip_metrics_match": true
+    },
+    "qwen_nms095": {
+      "rows": 400,
+      "boxes": 261,
+      "sha256": "10f2e2193cf0be972bd2637b864d29896978c7f695ce7df856d1a4320c98b0db",
+      "roundtrip_metrics_match": true
+    }
+  },
+  "journal_records": 400,
+  "unique_successful_photos": 400,
+  "successful_reprocessing_count": 0,
+  "gallery_images": 24,
+  "gold_sha256_final": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "main_evaluator_missing": true,
+  "missing_models": [
+    "Grounding DINO tiny",
+    "OWLv2 base"
+  ]
+}

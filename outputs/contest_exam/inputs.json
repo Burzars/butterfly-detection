@@ -1,0 +1,9 @@
+{
+  "created_at_unix": 1795117202.041028,
+  "frozen": {
+    "dataset_sha256": "3c06a1728cd3d7b163486153f3978d987c3fa90fa35b97b68a6ae848de03684b",
+    "template_sha256": "61379131b3ea049d61723be89ce3bfd11e9f93c9e691e1ec6d54cfef52a5988f",
+    "selection_sha256": "81cc433cd1a3588bb7d28be0f49bcf2e7ee816ce2839fcbd5c396189d37f01c6",
+    "target_rule": "All adult daytime/nighttime butterflies including moths, as explicitly confirmed by user; original selected prompt unchanged."
+  }
+}

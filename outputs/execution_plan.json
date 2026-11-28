@@ -1,0 +1,11 @@
+{
+  "chunk_size": 25,
+  "completed_prefix_at_start": 400,
+  "cumulative_limits": [
+    null
+  ],
+  "reason": "Reset unused MPS allocator cache between fresh processes on 18 GiB RAM",
+  "model_settings_unchanged": true,
+  "successful_photos_repeated": false,
+  "timing_note": "Each fresh model load and warmup is recorded separately in sessions.jsonl"
+}

@@ -1,0 +1,5 @@
+{
+  "complete": true,
+  "images": 400,
+  "timing_note": "Source image latency plus measured extra postprocess; no second model run"
+}

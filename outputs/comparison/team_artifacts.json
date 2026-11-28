@@ -1,0 +1,11 @@
+{
+  "main_evaluator": null,
+  "missing_detector_results": [
+    "grounding_dino",
+    "owlv2"
+  ],
+  "metric_implementation": "butterfly_pipeline.geometry.match: maximum-cardinality augmenting paths",
+  "qwen_confidence_sweep": "not meaningful: constant score=1.0",
+  "gold_sha256_after": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "gold_unchanged": true
+}

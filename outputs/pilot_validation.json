@@ -1,0 +1,76 @@
+{
+  "photos": 3,
+  "technical_success": true,
+  "coordinate_check": "Qwen3 per-axis /1000; original EXIF-oriented dimensions; tested on rectangular images",
+  "rows": [
+    {
+      "photo_id": 760640706,
+      "raw": "```json\n[\n\t{\"bbox_2d\": [258, 215, 540, 405], \"label\": \"butterfly\"}\n]\n```",
+      "elapsed_s": 7.693927957909182,
+      "width": 1536,
+      "height": 2048,
+      "detections": [
+        {
+          "bbox": [
+            396.288,
+            440.32,
+            829.44,
+            829.44
+          ],
+          "category_id": 1,
+          "score": 1.0
+        }
+      ],
+      "memory": {
+        "allocated_bytes": 4264567296,
+        "driver_allocated_bytes": 7528792064
+      }
+    },
+    {
+      "photo_id": 760734357,
+      "raw": "```json\n[\n\t{\"bbox_2d\": [50, 189, 817, 812], \"label\": \"butterfly\"}\n]\n```",
+      "elapsed_s": 6.69016333296895,
+      "width": 1542,
+      "height": 2048,
+      "detections": [
+        {
+          "bbox": [
+            77.1,
+            387.072,
+            1259.814,
+            1662.976
+          ],
+          "category_id": 1,
+          "score": 1.0
+        }
+      ],
+      "memory": {
+        "allocated_bytes": 4264542720,
+        "driver_allocated_bytes": 7491239936
+      }
+    },
+    {
+      "photo_id": 760748225,
+      "raw": "```json\n[\n\t{\"bbox_2d\": [291, 275, 721, 769], \"label\": \"butterfly\"}\n]\n```",
+      "elapsed_s": 3.400449834065512,
+      "width": 429,
+      "height": 422,
+      "detections": [
+        {
+          "bbox": [
+            124.839,
+            116.05,
+            309.309,
+            324.518
+          ],
+          "category_id": 1,
+          "score": 1.0
+        }
+      ],
+      "memory": {
+        "allocated_bytes": 4259127552,
+        "driver_allocated_bytes": 8854585344
+      }
+    }
+  ]
+}

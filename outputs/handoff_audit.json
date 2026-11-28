@@ -1,0 +1,27 @@
+{
+  "valid": true,
+  "gold_path": "/Users/mikhail_isaev/Documents/Разметка_проект/golden.jsonl",
+  "gold_sha256_before": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "gold_sha256_after": "f7893a8d2952be0bbaa56b609f9611e84fc9fa6cf791e0507b74b18b36413579",
+  "canonical_images": "/Users/mikhail_isaev/Documents/Разметка_проект/dataset_handoff_400/final_dataset_400",
+  "photos": 400,
+  "unique_photo_ids": 400,
+  "boxes": 248,
+  "empty_photos": 160,
+  "readable_verified_images": 400,
+  "exif_orientations": {
+    "1": 400
+  },
+  "coordinate_frame": "EXIF-transposed original pixels; golden normalized xywh",
+  "source_groups": {
+    "butterflies": 150,
+    "moths": 90,
+    "beetles": 50,
+    "bees_wasps_ants": 40,
+    "flies": 25,
+    "caterpillars": 25,
+    "plants": 20
+  },
+  "source_sha256": "9f8de0ef96ad3773de29e1580cf3e7e011fa54447c353d3aa4e67a06e33e8843",
+  "issues": []
+}

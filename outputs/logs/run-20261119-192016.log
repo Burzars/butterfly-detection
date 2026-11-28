@@ -1,0 +1,667 @@
+{
+  "python": "3.13.3",
+  "platform": "macOS-14.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "Pillow": "11.3.0",
+  "numpy": "2.3.1",
+  "accelerate": "1.11.0",
+  "qwen3_module_available": true,
+  "mps_built": true,
+  "mps_available": true,
+  "mps_smoke": true
+}
+Session through 75/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 75
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/3] 761773075.jpg ok boxes=1 3.50s
+[2/3] 761781912.jpg ok boxes=1 6.51s
+[3/3] 761783794.jpg ok boxes=1 6.05s
+{
+  "expected": 400,
+  "present": 75,
+  "ok": 75,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795105230.400245,
+    "attempted": 3,
+    "load_s": 9.849707457935438,
+    "warmup_s": 4.071524458006024,
+    "finished_at_unix": 1795105261.881363
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 100/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 100
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 761792971.jpg ok boxes=1 6.32s
+[2/25] 761793314.jpg ok boxes=0 4.46s
+[3/25] 761803130.jpg ok boxes=1 7.18s
+[4/25] 761828886.jpg ok boxes=1 7.52s
+[5/25] 761832401.jpg ok boxes=1 7.02s
+[6/25] 761833169.jpg ok boxes=0 4.40s
+[7/25] 761834077.jpg ok boxes=1 6.20s
+[8/25] 761850623.jpg ok boxes=1 7.66s
+[9/25] 761853118.jpg ok boxes=0 4.97s
+[10/25] 761864040.jpg ok boxes=1 7.01s
+[11/25] 761866417.jpg ok boxes=1 7.82s
+[12/25] 761882503.jpg ok boxes=1 6.92s
+[13/25] 761884777.jpg ok boxes=1 7.58s
+[14/25] 761897547.jpg ok boxes=1 7.71s
+[15/25] 761914588.jpg ok boxes=1 7.40s
+[16/25] 761918617.jpg ok boxes=0 5.44s
+[17/25] 761939599.jpg ok boxes=1 10.30s
+[18/25] 761978996.jpg ok boxes=1 6.56s
+[19/25] 761980754.jpg ok boxes=0 7.51s
+[20/25] 761980784.jpg ok boxes=1 6.38s
+[21/25] 761988032.jpg ok boxes=1 6.56s
+[22/25] 762005642.jpg ok boxes=1 6.59s
+[23/25] 762012832.jpg ok boxes=1 6.48s
+[24/25] 762052670.jpg ok boxes=0 4.55s
+[25/25] 762072266.jpg ok boxes=1 6.07s
+{
+  "expected": 400,
+  "present": 100,
+  "ok": 100,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795105269.0404851,
+    "attempted": 25,
+    "load_s": 14.796367292059585,
+    "warmup_s": 7.8105206249747425,
+    "finished_at_unix": 1795105460.167596
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 125/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 125
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762077565.jpg ok boxes=1 6.01s
+[2/25] 762082251.jpg ok boxes=1 6.69s
+[3/25] 762098396.jpg ok boxes=1 6.48s
+[4/25] 762098881.jpg ok boxes=1 8.27s
+[5/25] 762102472.jpg ok boxes=1 6.36s
+[6/25] 762102777.jpg ok boxes=1 6.17s
+[7/25] 762105409.jpg ok boxes=1 6.33s
+[8/25] 762110512.jpg ok boxes=1 6.95s
+[9/25] 762125600.jpg ok boxes=1 6.66s
+[10/25] 762138814.jpg ok boxes=1 6.27s
+[11/25] 762151539.jpg ok boxes=1 6.59s
+[12/25] 762181969.jpg ok boxes=0 5.31s
+[13/25] 762197262.jpg ok boxes=1 4.64s
+[14/25] 762224488.jpg ok boxes=1 7.51s
+[15/25] 762238129.jpg ok boxes=1 6.46s
+[16/25] 762249812.jpg ok boxes=0 4.35s
+[17/25] 762258001.jpg ok boxes=0 4.12s
+[18/25] 762258433.jpg ok boxes=1 6.01s
+[19/25] 762264076.jpg ok boxes=1 11.21s
+[20/25] 762312198.jpg ok boxes=0 4.03s
+[21/25] 762322057.jpg ok boxes=1 6.22s
+[22/25] 762322081.jpg ok boxes=1 6.22s
+[23/25] 762339108.jpg ok boxes=1 8.55s
+[24/25] 762339277.jpg ok boxes=1 6.67s
+[25/25] 762373286.jpg ok boxes=1 6.32s
+{
+  "expected": 400,
+  "present": 125,
+  "ok": 125,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795105468.027681,
+    "attempted": 25,
+    "load_s": 7.202080958057195,
+    "warmup_s": 6.443671500077471,
+    "finished_at_unix": 1795105644.119224
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 150/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 150
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762375772.jpg ok boxes=0 3.84s
+[2/25] 762392674.jpg ok boxes=1 6.49s
+[3/25] 762411961.jpg ok boxes=0 4.34s
+[4/25] 762417526.jpg ok boxes=0 4.20s
+[5/25] 762418100.jpg ok boxes=1 6.16s
+[6/25] 762478784.jpg ok boxes=0 3.93s
+[7/25] 762481424.jpg ok boxes=1 6.47s
+[8/25] 762482601.jpg ok boxes=0 3.84s
+[9/25] 762498885.jpg ok boxes=1 6.53s
+[10/25] 762517549.jpg ok boxes=1 6.47s
+[11/25] 762517553.jpg ok boxes=1 7.02s
+[12/25] 762517963.jpg ok boxes=1 6.52s
+[13/25] 762525008.jpg ok boxes=0 4.73s
+[14/25] 762538109.jpg ok boxes=1 7.59s
+[15/25] 762555902.jpg ok boxes=1 7.39s
+[16/25] 762567381.jpg ok boxes=1 7.49s
+[17/25] 762598738.jpg ok boxes=1 6.60s
+[18/25] 762622379.jpg ok boxes=1 6.35s
+[19/25] 762631844.jpg ok boxes=1 6.17s
+[20/25] 762645146.jpg ok boxes=0 5.27s
+[21/25] 762647369.jpg ok boxes=1 6.83s
+[22/25] 762648669.jpg ok boxes=1 6.80s
+[23/25] 762655060.jpg ok boxes=1 6.40s
+[24/25] 762657076.jpg ok boxes=1 6.47s
+[25/25] 762657402.jpg ok boxes=0 4.19s
+{
+  "expected": 400,
+  "present": 150,
+  "ok": 150,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795105652.358102,
+    "attempted": 25,
+    "load_s": 9.089847915805876,
+    "warmup_s": 4.4062609588727355,
+    "finished_at_unix": 1795105816.096737
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 175/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 175
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762666364.jpg ok boxes=1 6.43s
+[2/25] 762672418.jpg ok boxes=1 6.38s
+[3/25] 762679766.jpg ok boxes=1 6.42s
+[4/25] 762682358.jpg ok boxes=1 6.50s
+[5/25] 762685653.jpg ok boxes=1 6.37s
+[6/25] 762688864.jpg ok boxes=1 6.35s
+[7/25] 762688897.jpg ok boxes=1 6.48s
+[8/25] 762708540.jpg ok boxes=1 6.31s
+[9/25] 762719515.jpg ok boxes=1 6.34s
+[10/25] 762728314.jpg ok boxes=2 8.10s
+[11/25] 762730475.jpg ok boxes=1 8.31s
+[12/25] 762745202.jpg ok boxes=1 6.36s
+[13/25] 762745752.jpg ok boxes=0 4.59s
+[14/25] 762749262.jpg ok boxes=1 7.31s
+[15/25] 762749691.jpg ok boxes=0 4.74s
+[16/25] 762750567.jpg ok boxes=1 5.94s
+[17/25] 762752426.jpg ok boxes=0 5.55s
+[18/25] 762755243.jpg ok boxes=0 4.11s
+[19/25] 762789516.jpg ok boxes=0 5.47s
+[20/25] 762790405.jpg ok boxes=1 6.35s
+[21/25] 762794151.jpg ok boxes=0 4.18s
+[22/25] 762800660.jpg ok boxes=1 6.06s
+[23/25] 762803177.jpg ok boxes=1 6.06s
+[24/25] 762803227.jpg ok boxes=1 6.53s
+[25/25] 762803332.jpg ok boxes=0 4.35s
+{
+  "expected": 400,
+  "present": 175,
+  "ok": 175,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795105824.029571,
+    "attempted": 25,
+    "load_s": 7.2455928339622915,
+    "warmup_s": 7.044667334062979,
+    "finished_at_unix": 1795105992.078155
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 200/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 200
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 762803575.jpg ok boxes=1 6.27s
+[2/25] 762803716.jpg ok boxes=1 6.05s
+[3/25] 762806666.jpg ok boxes=1 6.75s
+[4/25] 762812854.jpg ok boxes=0 4.13s
+[5/25] 762820781.jpg ok boxes=1 6.06s
+[6/25] 762826707.jpg ok boxes=0 4.01s
+[7/25] 762832265.jpg ok boxes=1 8.09s
+[8/25] 762835197.jpg ok boxes=0 4.48s
+[9/25] 762871702.jpg ok boxes=1 7.83s
+[10/25] 762881643.jpg ok boxes=0 5.01s
+[11/25] 762928498.jpg ok boxes=0 4.15s
+[12/25] 762931036.jpg ok boxes=0 5.39s
+[13/25] 762952041.jpg ok boxes=1 7.71s
+[14/25] 762953035.jpg ok boxes=0 4.36s
+[15/25] 762957220.jpg ok boxes=1 9.50s
+[16/25] 762968113.jpg ok boxes=0 4.48s
+[17/25] 762972830.jpg ok boxes=0 4.18s
+[18/25] 763006316.jpg ok boxes=0 4.16s
+[19/25] 763006734.jpg ok boxes=0 3.83s
+[20/25] 763006809.jpg ok boxes=0 4.46s
+[21/25] 763012984.jpg ok boxes=1 7.00s
+[22/25] 763017031.jpg ok boxes=1 6.72s
+[23/25] 763017139.jpg ok boxes=1 6.31s
+[24/25] 763017713.jpg ok boxes=0 3.92s
+[25/25] 763022684.jpg ok boxes=0 4.18s
+{
+  "expected": 400,
+  "present": 200,
+  "ok": 200,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795106000.131563,
+    "attempted": 25,
+    "load_s": 8.656243624864146,
+    "warmup_s": 7.2081470841076225,
+    "finished_at_unix": 1795106157.19906
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 225/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 225
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763026659.jpg ok boxes=1 6.24s
+[2/25] 763029167.jpg ok boxes=1 6.26s
+[3/25] 763029596.jpg ok boxes=1 6.25s
+[4/25] 763034625.jpg ok boxes=0 4.17s
+[5/25] 763043478.jpg ok boxes=1 6.40s
+[6/25] 763050607.jpg ok boxes=1 6.34s
+[7/25] 763057645.jpg ok boxes=1 6.18s
+[8/25] 763066715.jpg ok boxes=1 6.37s
+[9/25] 763068051.jpg ok boxes=0 4.14s
+[10/25] 763070182.jpg ok boxes=0 4.20s
+[11/25] 763070268.jpg ok boxes=1 7.72s
+[12/25] 763070275.jpg ok boxes=1 6.45s
+[13/25] 763103572.jpg ok boxes=1 4.13s
+[14/25] 763114695.jpg ok boxes=1 3.60s
+[15/25] 763116769.jpg ok boxes=1 8.42s
+[16/25] 763123380.jpg ok boxes=1 5.53s
+[17/25] 763130445.jpg ok boxes=1 9.21s
+[18/25] 763147045.jpg ok boxes=0 4.34s
+[19/25] 763159094.jpg ok boxes=1 7.95s
+[20/25] 763174623.jpg ok boxes=0 6.55s
+[21/25] 763187230.jpg ok boxes=1 7.94s
+[22/25] 763231284.jpg ok boxes=0 4.19s
+[23/25] 763233834.jpg ok boxes=0 4.22s
+[24/25] 763234057.jpg ok boxes=1 6.58s
+[25/25] 763234115.jpg ok boxes=1 7.16s
+{
+  "expected": 400,
+  "present": 225,
+  "ok": 225,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795106165.156526,
+    "attempted": 25,
+    "load_s": 9.329045540886,
+    "warmup_s": 6.8910993328318,
+    "finished_at_unix": 1795106334.0996962
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 250/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 250
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763237909.jpg ok boxes=1 6.16s
+[2/25] 763266951.jpg ok boxes=1 6.30s
+[3/25] 763266970.jpg ok boxes=1 5.92s
+[4/25] 763267051.jpg ok boxes=0 3.77s
+[5/25] 763267101.jpg ok boxes=1 5.95s
+[6/25] 763267282.jpg ok boxes=1 6.25s
+[7/25] 763270479.jpg ok boxes=0 4.76s
+[8/25] 763283647.jpg ok boxes=0 5.79s
+[9/25] 763289424.jpg ok boxes=0 4.49s
+[10/25] 763294595.jpg ok boxes=1 6.59s
+[11/25] 763307895.jpg ok boxes=1 6.53s
+[12/25] 763323182.jpg ok boxes=1 6.94s
+[13/25] 763338730.jpg ok boxes=1 6.73s
+[14/25] 763338918.jpg ok boxes=1 5.64s
+[15/25] 763355735.jpg ok boxes=1 7.12s
+[16/25] 763355810.jpg ok boxes=1 6.86s
+[17/25] 763357290.jpg ok boxes=0 5.20s
+[18/25] 763357868.jpg ok boxes=0 4.32s
+[19/25] 763358130.jpg ok boxes=0 1.72s
+[20/25] 763358332.jpg ok boxes=1 4.68s
+[21/25] 763359115.jpg ok boxes=0 3.69s
+[22/25] 763359730.jpg ok boxes=0 4.62s
+[23/25] 763364602.jpg ok boxes=1 6.60s
+[24/25] 763387343.jpg ok boxes=0 4.14s
+[25/25] 763399516.jpg ok boxes=1 6.56s
+{
+  "expected": 400,
+  "present": 250,
+  "ok": 250,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795106342.7692978,
+    "attempted": 25,
+    "load_s": 9.821051083039492,
+    "warmup_s": 6.849102000007406,
+    "finished_at_unix": 1795106499.3152618
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 275/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 275
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763402375.jpg ok boxes=1 6.06s
+[2/25] 763402695.jpg ok boxes=0 4.07s
+[3/25] 763405204.jpg ok boxes=0 4.55s
+[4/25] 763418261.jpg ok boxes=0 3.96s
+[5/25] 763418285.jpg ok boxes=1 6.07s
+[6/25] 763424080.jpg ok boxes=1 6.51s
+[7/25] 763438480.jpg ok boxes=0 6.31s
+[8/25] 763441884.jpg ok boxes=0 4.39s
+[9/25] 763444693.jpg ok boxes=1 6.32s
+[10/25] 763467683.jpg ok boxes=0 5.44s
+[11/25] 763471332.jpg ok boxes=1 7.00s
+[12/25] 763480025.jpg ok boxes=1 7.34s
+[13/25] 763480400.jpg ok boxes=0 5.23s
+[14/25] 763485227.jpg ok boxes=0 4.26s
+[15/25] 763492535.jpg ok boxes=1 8.26s
+[16/25] 763493232.jpg ok boxes=1 6.43s
+[17/25] 763501152.jpg ok boxes=1 6.67s
+[18/25] 763509185.jpg ok boxes=1 8.40s
+[19/25] 763514959.jpg ok boxes=0 4.59s
+[20/25] 763522046.jpg ok boxes=0 6.56s
+[21/25] 763530754.jpg ok boxes=2 8.05s
+[22/25] 763533454.jpg ok boxes=0 2.80s
+[23/25] 763575894.jpg ok boxes=1 9.11s
+[24/25] 763579911.jpg ok boxes=0 5.75s
+[25/25] 763586790.jpg ok boxes=1 6.30s
+{
+  "expected": 400,
+  "present": 275,
+  "ok": 275,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795106507.5860128,
+    "attempted": 25,
+    "load_s": 9.1522779581137,
+    "warmup_s": 6.780385083053261,
+    "finished_at_unix": 1795106676.134627
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 300/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 300
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763589531.jpg ok boxes=1 6.27s
+[2/25] 763590320.jpg ok boxes=1 6.37s
+[3/25] 763590770.jpg ok boxes=0 4.02s
+[4/25] 763606318.jpg ok boxes=0 4.42s
+[5/25] 763620234.jpg ok boxes=1 3.71s
+[6/25] 763644000.jpg ok boxes=1 7.12s
+[7/25] 763664412.jpg ok boxes=1 7.07s
+[8/25] 763676455.jpg ok boxes=1 6.43s
+[9/25] 763693562.jpg ok boxes=0 3.48s
+[10/25] 763693580.jpg ok boxes=0 1.10s
+[11/25] 763693850.jpg ok boxes=1 5.71s
+[12/25] 763693874.jpg ok boxes=0 1.69s
+[13/25] 763695449.jpg ok boxes=0 5.22s
+[14/25] 763704402.jpg ok boxes=0 4.12s
+[15/25] 763733789.jpg ok boxes=1 10.53s
+[16/25] 763733978.jpg ok boxes=1 6.80s
+[17/25] 763747425.jpg ok boxes=0 5.11s
+[18/25] 763747580.jpg ok boxes=1 6.49s
+[19/25] 763747725.jpg ok boxes=1 6.42s
+[20/25] 763753198.jpg ok boxes=0 4.38s
+[21/25] 763753618.jpg ok boxes=1 6.44s
+[22/25] 763753821.jpg ok boxes=0 7.28s
+[23/25] 763754924.jpg ok boxes=1 6.61s
+[24/25] 763755062.jpg ok boxes=0 4.67s
+[25/25] 763755211.jpg ok boxes=1 6.48s
+{
+  "expected": 400,
+  "present": 300,
+  "ok": 300,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795106684.665223,
+    "attempted": 25,
+    "load_s": 9.194444250082597,
+    "warmup_s": 6.957248916151002,
+    "finished_at_unix": 1795106841.2226272
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 325/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 325
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763766608.jpg ok boxes=1 6.41s
+[2/25] 763782398.jpg ok boxes=0 4.13s
+[3/25] 763794468.jpg ok boxes=0 3.89s
+[4/25] 763798383.jpg ok boxes=0 3.77s
+[5/25] 763803577.jpg ok boxes=1 6.69s
+[6/25] 763805923.jpg ok boxes=0 3.82s
+[7/25] 763806355.jpg ok boxes=0 4.12s
+[8/25] 763807763.jpg ok boxes=0 6.88s
+[9/25] 763809006.jpg ok boxes=1 8.47s
+[10/25] 763809966.jpg ok boxes=1 7.51s
+[11/25] 763811689.jpg ok boxes=0 4.22s
+[12/25] 763820684.jpg ok boxes=0 4.12s
+[13/25] 763846212.jpg ok boxes=0 4.44s
+[14/25] 763861663.jpg ok boxes=1 7.29s
+[15/25] 763863403.jpg ok boxes=1 7.22s
+[16/25] 763868681.jpg ok boxes=0 4.60s
+[17/25] 763882220.jpg ok boxes=1 7.87s
+[18/25] 763883730.jpg ok boxes=1 4.05s
+[19/25] 763886533.jpg ok boxes=1 6.71s
+[20/25] 763887536.jpg ok boxes=1 7.29s
+[21/25] 763887713.jpg ok boxes=1 6.47s
+[22/25] 763892752.jpg ok boxes=1 3.78s
+[23/25] 763898861.jpg ok boxes=0 9.16s
+[24/25] 763907231.jpg ok boxes=1 5.56s
+[25/25] 763914396.jpg ok boxes=1 12.15s
+{
+  "expected": 400,
+  "present": 325,
+  "ok": 325,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795106850.3964028,
+    "attempted": 25,
+    "load_s": 7.632557292003185,
+    "warmup_s": 6.870736999902874,
+    "finished_at_unix": 1795107017.948071
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 350/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 350
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 763915651.jpg ok boxes=1 6.04s
+[2/25] 763918376.jpg ok boxes=1 6.70s
+[3/25] 763918593.jpg ok boxes=1 6.38s
+[4/25] 763922042.jpg ok boxes=1 4.38s
+[5/25] 763926645.jpg ok boxes=1 3.97s
+[6/25] 763928026.jpg ok boxes=0 4.20s
+[7/25] 763949216.jpg ok boxes=0 4.22s
+[8/25] 763965643.jpg ok boxes=1 6.17s
+[9/25] 763966043.jpg ok boxes=1 7.24s
+[10/25] 763973820.jpg ok boxes=1 5.02s
+[11/25] 763987224.jpg ok boxes=0 4.77s
+[12/25] 763989861.jpg ok boxes=0 5.76s
+[13/25] 763995193.jpg ok boxes=1 6.00s
+[14/25] 764001981.jpg ok boxes=0 4.93s
+[15/25] 764014271.jpg ok boxes=1 6.63s
+[16/25] 764019032.jpg ok boxes=0 5.95s
+[17/25] 764023567.jpg ok boxes=1 7.52s
+[18/25] 764028369.jpg ok boxes=1 10.10s
+[19/25] 764040055.jpg ok boxes=1 14.17s
+[20/25] 764040117.jpg ok boxes=0 9.23s
+[21/25] 764040135.jpg ok boxes=0 5.22s
+[22/25] 764040187.jpg ok boxes=0 4.60s
+[23/25] 764077773.jpg ok boxes=0 6.02s
+[24/25] 764083336.jpg ok boxes=1 7.65s
+[25/25] 764083567.jpg ok boxes=1 4.14s
+{
+  "expected": 400,
+  "present": 350,
+  "ok": 350,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795107026.828563,
+    "attempted": 25,
+    "load_s": 11.239345709094778,
+    "warmup_s": 6.963628166820854,
+    "finished_at_unix": 1795107204.233093
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 375/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume --limit 375
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 764107207.jpg ok boxes=0 3.97s
+[2/25] 764122420.jpg ok boxes=0 5.04s
+[3/25] 764145911.jpg ok boxes=1 8.01s
+[4/25] 764147345.jpg ok boxes=1 7.30s
+[5/25] 764168513.jpg ok boxes=0 1.66s
+[6/25] 764172146.jpg ok boxes=1 6.68s
+[7/25] 764178035.jpg ok boxes=1 6.73s
+[8/25] 764182944.jpg ok boxes=1 7.90s
+[9/25] 764188458.jpg ok boxes=0 6.06s
+[10/25] 764192005.jpg ok boxes=0 5.13s
+[11/25] 764197064.jpg ok boxes=1 7.61s
+[12/25] 764198179.jpg ok boxes=0 4.88s
+[13/25] 764199079.jpg ok boxes=1 6.63s
+[14/25] 764200443.jpg ok boxes=1 6.75s
+[15/25] 764215607.jpg ok boxes=0 4.77s
+[16/25] 764235364.jpg ok boxes=0 4.11s
+[17/25] 764241517.jpg ok boxes=0 3.89s
+[18/25] 764253340.jpg ok boxes=0 4.46s
+[19/25] 764266647.jpg ok boxes=1 7.33s
+[20/25] 764266938.jpg ok boxes=1 8.26s
+[21/25] 764266940.jpg ok boxes=1 6.93s
+[22/25] 764269065.jpg ok boxes=0 4.55s
+[23/25] 764285096.jpg ok boxes=0 4.67s
+[24/25] 764286579.jpg ok boxes=0 4.18s
+[25/25] 764287677.jpg ok boxes=1 6.36s
+{
+  "expected": 400,
+  "present": 375,
+  "ok": 375,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": false,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795107213.942917,
+    "attempted": 25,
+    "load_s": 10.67630191706121,
+    "warmup_s": 5.017672542016953,
+    "finished_at_unix": 1795107376.059415
+  }
+}
+Pilot finished. Inspect outputs/qwen_raw/records.jsonl. Rerun without --pilot for the complete dataset.
+Session through 400/400, attempt 1/3, model revision 89644892e4d85e24eaac8bacfd4f463576704203
+
+$ butterfly infer --manifest data/manifest.json --run outputs/qwen_raw --device mps --revision 89644892e4d85e24eaac8bacfd4f463576704203 --resume
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[1/25] 764319839.jpg ok boxes=0 4.23s
+[2/25] 764326952.jpg ok boxes=0 4.03s
+[3/25] 764329094.jpg ok boxes=1 6.51s
+[4/25] 764335724.jpg ok boxes=0 6.04s
+[5/25] 764364568.jpg ok boxes=0 4.39s
+[6/25] 764364630.jpg ok boxes=0 4.56s
+[7/25] 764364656.jpg ok boxes=0 4.20s
+[8/25] 764364698.jpg ok boxes=0 4.07s
+[9/25] 764365069.jpg ok boxes=0 4.14s
+[10/25] 764365359.jpg ok boxes=0 3.91s
+[11/25] 764365388.jpg ok boxes=0 4.24s
+[12/25] 764366623.jpg ok boxes=0 3.82s
+[13/25] 764369175.jpg ok boxes=0 4.15s
+[14/25] 764369202.jpg ok boxes=0 4.15s
+[15/25] 764372990.jpg ok boxes=0 3.81s
+[16/25] 764373579.jpg ok boxes=0 4.23s
+[17/25] 764376341.jpg ok boxes=0 3.89s
+[18/25] 764376548.jpg ok boxes=0 5.50s
+[19/25] 764378091.jpg ok boxes=0 4.37s
+[20/25] 764378111.jpg ok boxes=0 4.40s
+[21/25] 764379075.jpg ok boxes=0 3.83s
+[22/25] 764379282.jpg ok boxes=0 5.30s
+[23/25] 764379339.jpg ok boxes=0 4.34s
+[24/25] 764379975.jpg ok boxes=0 4.17s
+[25/25] 764381981.jpg ok boxes=0 4.82s
+{
+  "expected": 400,
+  "present": 400,
+  "ok": 400,
+  "errors": 0,
+  "active_errors": 0,
+  "complete": true,
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "last_session": {
+    "started_at_unix": 1795107384.406209,
+    "attempted": 25,
+    "load_s": 9.38140229205601,
+    "warmup_s": 4.7898376658558846,
+    "finished_at_unix": 1795107512.3375502
+  }
+}
+
+$ butterfly postprocess --manifest data/manifest.json --source outputs/qwen_raw --run outputs/qwen_nms095 --nms-iou 0.95
+{
+  "images": 400,
+  "run": "outputs/qwen_nms095"
+}
+
+$ butterfly visualize --manifest data/manifest.json --predictions outputs/qwen_nms095/predictions.jsonl --out outputs/gallery --gold /Users/mikhail_isaev/Documents/Разметка_проект/golden.jsonl
+{
+  "gallery": "outputs/gallery/index.html",
+  "images": 24
+}
+
+$ butterfly compare --manifest data/manifest.json --gold /Users/mikhail_isaev/Documents/Разметка_проект/golden.jsonl --run qwen_raw=outputs/qwen_raw --run qwen_nms095=outputs/qwen_nms095 --out outputs/comparison --partial
+{
+  "complete_three_models": false,
+  "leaderboard": "outputs/comparison/leaderboard.md"
+}

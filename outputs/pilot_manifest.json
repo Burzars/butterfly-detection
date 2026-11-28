@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "root": "/Users/mikhail_isaev/Documents/Разметка_проект/dataset_handoff_400/final_dataset_400",
+  "images": [
+    {
+      "image_id": 1,
+      "photo_id": 760640706,
+      "file_name": "760640706.jpg",
+      "width": 1536,
+      "height": 2048,
+      "sha256": "f587916895d79449e7246958fc302a7609b7e07438f1747fcb56d7f95bf2f872",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 2,
+      "photo_id": 760734357,
+      "file_name": "760734357.jpg",
+      "width": 1542,
+      "height": 2048,
+      "sha256": "dbd00c6290edcff4f9d4532a34558c6de4ec7cdb4c07c5b054d60f09cd9c5d13",
+      "group": "butterflies"
+    },
+    {
+      "image_id": 3,
+      "photo_id": 760748225,
+      "file_name": "760748225.jpg",
+      "width": 429,
+      "height": 422,
+      "sha256": "9bca45ccab37a79f6eb4838e311063d3a08b51d906030862d9d6b36d05ed68ab",
+      "group": "butterflies"
+    }
+  ],
+  "coordinate_frame": "exif-transposed original image pixels; xyxy; continuous edges",
+  "duplicate_groups": []
+}

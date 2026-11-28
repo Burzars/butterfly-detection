@@ -1,0 +1,8 @@
+{
+  "factor": "duplicate-box removal only",
+  "baseline": "NMS disabled (IoU=1.0)",
+  "variant": "NMS IoU=0.95; scores, prompt, images, model weights unchanged",
+  "hypothesis": "Near-duplicate boxes may cause FP; NMS may increase precision and F1@0.5, but can remove strongly overlapping real individuals and hurt recall.",
+  "metric": "object micro F1@IoU0.5; also P, R, F1@0.75 and FP on negative images",
+  "manifest_hash": "f68da36df37a786eec564ddff1536d3b58eb8bc0df6ae30f1c70d768a66e808c"
+}

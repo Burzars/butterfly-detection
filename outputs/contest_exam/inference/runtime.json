@@ -1,0 +1,58 @@
+{
+  "device": "mps",
+  "dtype": "float16",
+  "platform": "macOS-14.5-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "python": "3.13.3",
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "model_commit": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "mps_fallback": "0",
+  "timing_scope": "image_io+preprocess+inference+postprocess; excludes load,warmup,result_write",
+  "generation": {
+    "do_sample": false,
+    "num_beams": 1,
+    "use_cache": true,
+    "max_new_tokens": 1024
+  },
+  "preprocessing": {
+    "_processor_class": "Qwen3VLProcessor",
+    "size": {
+      "longest_edge": 16777216,
+      "shortest_edge": 65536
+    },
+    "min_pixels": 65536,
+    "max_pixels": 786432,
+    "patch_size": 16,
+    "temporal_patch_size": 2,
+    "merge_size": 2,
+    "image_mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "image_processor_type": "Qwen2VLImageProcessorFast",
+    "crop_size": null,
+    "pad_size": null,
+    "do_resize": true,
+    "default_to_square": true,
+    "resample": 3,
+    "do_center_crop": null,
+    "do_rescale": true,
+    "rescale_factor": 0.00392156862745098,
+    "do_normalize": true,
+    "do_pad": null,
+    "do_convert_rgb": true,
+    "return_tensors": null,
+    "data_format": "channels_first",
+    "input_data_format": null,
+    "device": null,
+    "disable_grouping": null
+  },
+  "score_semantics": "1.0 is an uncalibrated technical constant, not detector confidence"
+}

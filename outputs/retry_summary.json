@@ -1,0 +1,10 @@
+{
+  "journal_attempts": 400,
+  "latest_photos": 400,
+  "successful_photos": 400,
+  "failed_attempts": 0,
+  "failed_attempts_detail": [],
+  "failed_attempts_total_s": 0,
+  "model_load_total_s": 1502.2781404580455,
+  "warmup_total_s": 102.62173174973577
+}
